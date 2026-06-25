@@ -1,0 +1,1086 @@
+order_id,date,produit,categorie,quantite,prix_unitaire,total,region
+CMD-1000,2025-06-01,Ecran 27 pouces,Informatique,2,225.17,450.34,Ile-de-France
+CMD-1001,2025-06-02,Souris sans fil,Informatique,1,28.62,28.62,Auvergne-Rhone-Alpes
+CMD-1002,2025-06-02,Smartphone,Telephonie,2,625.85,1251.7,Nouvelle-Aquitaine
+CMD-1003,2025-06-02,Halteres 10kg,Sport,4,56.46,225.84,Ile-de-France
+CMD-1004,2025-06-02,Ecouteurs Bluetooth,Telephonie,3,88.75,266.25,Auvergne-Rhone-Alpes
+CMD-1005,2025-06-02,Cafetiere,Maison,1,59.96,59.96,Occitanie
+CMD-1006,2025-06-03,Cafetiere,Maison,4,61.18,244.72,Hauts-de-France
+CMD-1007,2025-06-03,Ecran 27 pouces,Informatique,3,235.76,707.28,Ile-de-France
+CMD-1008,2025-06-03,Clavier mecanique,Informatique,3,80.86,242.58,Auvergne-Rhone-Alpes
+CMD-1009,2025-06-04,Montre connectee,Sport,4,154.9,619.6,Occitanie
+CMD-1010,2025-06-05,Lampe LED,Maison,2,25.93,51.86,Ile-de-France
+CMD-1011,2025-06-05,Coque de protection,Telephonie,2,20.2,40.4,Occitanie
+CMD-1012,2025-06-06,Chargeur rapide,Telephonie,1,34.29,34.29,Ile-de-France
+CMD-1013,2025-06-06,Bouilloire,Maison,3,38.34,115.02,Nouvelle-Aquitaine
+CMD-1014,2025-06-06,Aspirateur robot,Maison,4,280.4,1121.6,Hauts-de-France
+CMD-1015,2025-06-06,Chargeur rapide,Telephonie,2,34.37,68.74,Nouvelle-Aquitaine
+CMD-1016,2025-06-06,Bouilloire,Maison,4,39.88,159.52,Auvergne-Rhone-Alpes
+CMD-1017,2025-06-07,Tapis de yoga,Sport,1,37.17,37.17,Auvergne-Rhone-Alpes
+CMD-1018,2025-06-07,Ecouteurs Bluetooth,Telephonie,1,90.0,90.0,Nouvelle-Aquitaine
+CMD-1019,2025-06-07,Montre connectee,Sport,1,155.77,155.77,Ile-de-France
+CMD-1020,2025-06-07,Lampe LED,Maison,1,24.7,24.7,Auvergne-Rhone-Alpes
+CMD-1021,2025-06-07,Tapis de yoga,Sport,3,37.67,113.01,Auvergne-Rhone-Alpes
+CMD-1022,2025-06-08,Ecran 27 pouces,Informatique,2,223.07,446.14,Auvergne-Rhone-Alpes
+CMD-1023,2025-06-08,Ecran 27 pouces,Informatique,4,219.08,876.32,Occitanie
+CMD-1024,2025-06-08,Aspirateur robot,Maison,1,274.77,274.77,Nouvelle-Aquitaine
+CMD-1025,2025-06-08,Ordinateur portable,Informatique,4,897.67,3590.68,Nouvelle-Aquitaine
+CMD-1026,2025-06-08,Coque de protection,Telephonie,4,21.46,85.84,Auvergne-Rhone-Alpes
+CMD-1027,2025-06-09,Halteres 10kg,Sport,2,57.35,114.7,Hauts-de-France
+CMD-1028,2025-06-09,Bouilloire,Maison,4,38.63,154.52,Auvergne-Rhone-Alpes
+CMD-1029,2025-06-09,Ecran 27 pouces,Informatique,1,236.09,236.09,Auvergne-Rhone-Alpes
+CMD-1030,2025-06-10,Smartphone,Telephonie,1,625.21,625.21,Ile-de-France
+CMD-1031,2025-06-10,Smartphone,Telephonie,1,637.05,637.05,Ile-de-France
+CMD-1032,2025-06-10,Chargeur rapide,Telephonie,4,34.22,136.88,Auvergne-Rhone-Alpes
+CMD-1033,2025-06-10,Halteres 10kg,Sport,4,58.02,232.08,Auvergne-Rhone-Alpes
+CMD-1034,2025-06-10,Ordinateur portable,Informatique,4,846.65,3386.6,Hauts-de-France
+CMD-1035,2025-06-11,Ordinateur portable,Informatique,1,851.99,851.99,Occitanie
+CMD-1036,2025-06-11,Clavier mecanique,Informatique,2,73.1,146.2,Hauts-de-France
+CMD-1037,2025-06-11,Ecouteurs Bluetooth,Telephonie,2,88.76,177.52,Auvergne-Rhone-Alpes
+CMD-1038,2025-06-11,Souris sans fil,Informatique,1,28.7,28.7,Nouvelle-Aquitaine
+CMD-1039,2025-06-12,Clavier mecanique,Informatique,2,75.21,150.42,Hauts-de-France
+CMD-1040,2025-06-13,Tapis de yoga,Sport,2,34.97,69.94,Hauts-de-France
+CMD-1041,2025-06-13,Bouilloire,Maison,3,40.2,120.6,Nouvelle-Aquitaine
+CMD-1042,2025-06-14,Coque de protection,Telephonie,3,19.57,58.71,Ile-de-France
+CMD-1043,2025-06-14,Ecran 27 pouces,Informatique,1,220.0,220.0,Hauts-de-France
+CMD-1044,2025-06-14,Smartphone,Telephonie,1,636.4,636.4,Ile-de-France
+CMD-1045,2025-06-14,Clavier mecanique,Informatique,4,72.42,289.68,Nouvelle-Aquitaine
+CMD-1046,2025-06-15,Ordinateur portable,Informatique,4,880.14,3520.56,Nouvelle-Aquitaine
+CMD-1047,2025-06-15,Lampe LED,Maison,2,25.93,51.86,Occitanie
+CMD-1048,2025-06-16,Bouilloire,Maison,2,41.49,82.98,Occitanie
+CMD-1049,2025-06-16,Montre connectee,Sport,1,142.68,142.68,Nouvelle-Aquitaine
+CMD-1050,2025-06-17,Ordinateur portable,Informatique,2,863.4,1726.8,Auvergne-Rhone-Alpes
+CMD-1051,2025-06-17,Cafetiere,Maison,2,59.88,119.76,Auvergne-Rhone-Alpes
+CMD-1052,2025-06-17,Montre connectee,Sport,1,155.52,155.52,Nouvelle-Aquitaine
+CMD-1053,2025-06-17,Cafetiere,Maison,2,59.06,118.12,Ile-de-France
+CMD-1054,2025-06-17,Chargeur rapide,Telephonie,3,36.0,108.0,Occitanie
+CMD-1055,2025-06-18,Bouilloire,Maison,3,42.71,128.13,Ile-de-France
+CMD-1056,2025-06-18,Souris sans fil,Informatique,3,28.67,86.01,Occitanie
+CMD-1057,2025-06-19,Aspirateur robot,Maison,4,286.08,1144.32,Hauts-de-France
+CMD-1058,2025-06-19,Ordinateur portable,Informatique,1,911.93,911.93,Auvergne-Rhone-Alpes
+CMD-1059,2025-06-20,Ecran 27 pouces,Informatique,2,231.35,462.7,Ile-de-France
+CMD-1060,2025-06-20,Lampe LED,Maison,1,26.67,26.67,Auvergne-Rhone-Alpes
+CMD-1061,2025-06-20,Smartphone,Telephonie,3,630.85,1892.55,Hauts-de-France
+CMD-1062,2025-06-20,Coque de protection,Telephonie,2,21.54,43.08,Auvergne-Rhone-Alpes
+CMD-1063,2025-06-20,Tapis de yoga,Sport,2,36.6,73.2,Occitanie
+CMD-1064,2025-06-21,Chargeur rapide,Telephonie,2,36.83,73.66,Ile-de-France
+CMD-1065,2025-06-21,Tapis de yoga,Sport,4,34.26,137.04,Hauts-de-France
+CMD-1066,2025-06-21,Lampe LED,Maison,2,24.47,48.94,Auvergne-Rhone-Alpes
+CMD-1067,2025-06-21,Montre connectee,Sport,3,159.35,478.05,Occitanie
+CMD-1068,2025-06-22,Montre connectee,Sport,1,144.75,144.75,Occitanie
+CMD-1069,2025-06-22,Chargeur rapide,Telephonie,1,33.74,33.74,Hauts-de-France
+CMD-1070,2025-06-22,Lampe LED,Maison,4,25.72,102.88,Nouvelle-Aquitaine
+CMD-1071,2025-06-23,Halteres 10kg,Sport,3,52.57,157.71,Hauts-de-France
+CMD-1072,2025-06-24,Chargeur rapide,Telephonie,4,33.57,134.28,Occitanie
+CMD-1073,2025-06-25,Cafetiere,Maison,3,60.96,182.88,Hauts-de-France
+CMD-1074,2025-06-25,Bouilloire,Maison,3,40.88,122.64,Auvergne-Rhone-Alpes
+CMD-1075,2025-06-25,Gourde isotherme,Sport,2,22.66,45.32,Occitanie
+CMD-1076,2025-06-25,Tapis de yoga,Sport,3,34.56,103.68,Hauts-de-France
+CMD-1077,2025-06-25,Bouilloire,Maison,4,40.3,161.2,Auvergne-Rhone-Alpes
+CMD-1078,2025-06-26,Halteres 10kg,Sport,1,54.28,54.28,Nouvelle-Aquitaine
+CMD-1079,2025-06-26,Cafetiere,Maison,2,62.25,124.5,Auvergne-Rhone-Alpes
+CMD-1080,2025-06-26,Coque de protection,Telephonie,1,19.12,19.12,Hauts-de-France
+CMD-1081,2025-06-26,Souris sans fil,Informatique,4,31.96,127.84,Nouvelle-Aquitaine
+CMD-1082,2025-06-26,Ecouteurs Bluetooth,Telephonie,4,90.18,360.72,Auvergne-Rhone-Alpes
+CMD-1083,2025-06-27,Souris sans fil,Informatique,2,29.19,58.38,Nouvelle-Aquitaine
+CMD-1084,2025-06-28,Clavier mecanique,Informatique,1,75.7,75.7,Hauts-de-France
+CMD-1085,2025-06-28,Bouilloire,Maison,4,42.32,169.28,Nouvelle-Aquitaine
+CMD-1086,2025-06-28,Halteres 10kg,Sport,4,55.47,221.88,Auvergne-Rhone-Alpes
+CMD-1087,2025-06-28,Bouilloire,Maison,2,39.43,78.86,Ile-de-France
+CMD-1088,2025-06-29,Chargeur rapide,Telephonie,3,34.7,104.1,Nouvelle-Aquitaine
+CMD-1089,2025-06-29,Clavier mecanique,Informatique,2,73.5,147.0,Auvergne-Rhone-Alpes
+CMD-1090,2025-06-29,Smartphone,Telephonie,4,601.79,2407.16,Nouvelle-Aquitaine
+CMD-1091,2025-06-30,Tapis de yoga,Sport,2,37.04,74.08,Hauts-de-France
+CMD-1092,2025-06-30,Souris sans fil,Informatique,4,28.52,114.08,Occitanie
+CMD-1093,2025-06-30,Bouilloire,Maison,4,40.8,163.2,Nouvelle-Aquitaine
+CMD-1094,2025-06-30,Ecouteurs Bluetooth,Telephonie,2,88.69,177.38,Hauts-de-France
+CMD-1095,2025-07-01,Montre connectee,Sport,4,156.62,626.48,Hauts-de-France
+CMD-1096,2025-07-02,Souris sans fil,Informatique,1,28.83,28.83,Hauts-de-France
+CMD-1097,2025-07-02,Ecouteurs Bluetooth,Telephonie,2,86.09,172.18,Hauts-de-France
+CMD-1098,2025-07-03,Ecouteurs Bluetooth,Telephonie,3,89.45,268.35,Hauts-de-France
+CMD-1099,2025-07-03,Bouilloire,Maison,3,42.34,127.02,Hauts-de-France
+CMD-1100,2025-07-03,Ordinateur portable,Informatique,3,832.28,2496.84,Ile-de-France
+CMD-1101,2025-07-04,Clavier mecanique,Informatique,2,79.43,158.86,Nouvelle-Aquitaine
+CMD-1102,2025-07-05,Coque de protection,Telephonie,4,20.74,82.96,Nouvelle-Aquitaine
+CMD-1103,2025-07-05,Ecouteurs Bluetooth,Telephonie,3,94.47,283.41,Auvergne-Rhone-Alpes
+CMD-1104,2025-07-06,Clavier mecanique,Informatique,3,72.3,216.9,Ile-de-France
+CMD-1105,2025-07-06,Bouilloire,Maison,4,42.9,171.6,Auvergne-Rhone-Alpes
+CMD-1106,2025-07-06,Clavier mecanique,Informatique,1,78.05,78.05,Occitanie
+CMD-1107,2025-07-06,Ordinateur portable,Informatique,3,866.37,2599.11,Occitanie
+CMD-1108,2025-07-06,Ecran 27 pouces,Informatique,1,243.9,243.9,Hauts-de-France
+CMD-1109,2025-07-07,Montre connectee,Sport,4,156.29,625.16,Hauts-de-France
+CMD-1110,2025-07-08,Bouilloire,Maison,4,40.26,161.04,Nouvelle-Aquitaine
+CMD-1111,2025-07-08,Lampe LED,Maison,2,26.45,52.9,Ile-de-France
+CMD-1112,2025-07-09,Halteres 10kg,Sport,4,56.32,225.28,Hauts-de-France
+CMD-1113,2025-07-09,Cafetiere,Maison,4,63.64,254.56,Auvergne-Rhone-Alpes
+CMD-1114,2025-07-09,Halteres 10kg,Sport,3,57.95,173.85,Occitanie
+CMD-1115,2025-07-10,Cafetiere,Maison,2,57.67,115.34,Hauts-de-France
+CMD-1116,2025-07-10,Halteres 10kg,Sport,4,56.87,227.48,Hauts-de-France
+CMD-1117,2025-07-10,Tapis de yoga,Sport,1,34.59,34.59,Hauts-de-France
+CMD-1118,2025-07-11,Lampe LED,Maison,4,25.55,102.2,Occitanie
+CMD-1119,2025-07-11,Montre connectee,Sport,3,156.21,468.63,Occitanie
+CMD-1120,2025-07-12,Aspirateur robot,Maison,1,292.25,292.25,Occitanie
+CMD-1121,2025-07-12,Clavier mecanique,Informatique,2,73.36,146.72,Hauts-de-France
+CMD-1122,2025-07-12,Lampe LED,Maison,1,26.46,26.46,Occitanie
+CMD-1123,2025-07-13,Aspirateur robot,Maison,3,266.52,799.56,Nouvelle-Aquitaine
+CMD-1124,2025-07-13,Chargeur rapide,Telephonie,1,37.68,37.68,Nouvelle-Aquitaine
+CMD-1125,2025-07-14,Ecouteurs Bluetooth,Telephonie,1,95.71,95.71,Nouvelle-Aquitaine
+CMD-1126,2025-07-14,Bouilloire,Maison,4,40.29,161.16,Auvergne-Rhone-Alpes
+CMD-1127,2025-07-14,Ecran 27 pouces,Informatique,4,221.91,887.64,Ile-de-France
+CMD-1128,2025-07-15,Tapis de yoga,Sport,1,33.94,33.94,Nouvelle-Aquitaine
+CMD-1129,2025-07-15,Cafetiere,Maison,2,57.92,115.84,Hauts-de-France
+CMD-1130,2025-07-15,Ecouteurs Bluetooth,Telephonie,4,96.13,384.52,Occitanie
+CMD-1131,2025-07-15,Montre connectee,Sport,1,154.39,154.39,Ile-de-France
+CMD-1132,2025-07-16,Chargeur rapide,Telephonie,1,33.96,33.96,Auvergne-Rhone-Alpes
+CMD-1133,2025-07-16,Clavier mecanique,Informatique,1,75.23,75.23,Nouvelle-Aquitaine
+CMD-1134,2025-07-17,Cafetiere,Maison,2,59.25,118.5,Occitanie
+CMD-1135,2025-07-17,Tapis de yoga,Sport,2,37.45,74.9,Nouvelle-Aquitaine
+CMD-1136,2025-07-17,Ecouteurs Bluetooth,Telephonie,1,91.87,91.87,Auvergne-Rhone-Alpes
+CMD-1137,2025-07-17,Aspirateur robot,Maison,1,268.17,268.17,Occitanie
+CMD-1138,2025-07-18,Bouilloire,Maison,1,40.44,40.44,Occitanie
+CMD-1139,2025-07-18,Montre connectee,Sport,4,151.04,604.16,Nouvelle-Aquitaine
+CMD-1140,2025-07-18,Souris sans fil,Informatique,3,30.85,92.55,Ile-de-France
+CMD-1141,2025-07-18,Clavier mecanique,Informatique,1,81.0,81.0,Occitanie
+CMD-1142,2025-07-18,Clavier mecanique,Informatique,4,76.31,305.24,Hauts-de-France
+CMD-1143,2025-07-19,Ecouteurs Bluetooth,Telephonie,4,96.84,387.36,Hauts-de-France
+CMD-1144,2025-07-19,Bouilloire,Maison,3,39.67,119.01,Ile-de-France
+CMD-1145,2025-07-19,Chargeur rapide,Telephonie,4,36.41,145.64,Occitanie
+CMD-1146,2025-07-20,Souris sans fil,Informatique,1,29.73,29.73,Occitanie
+CMD-1147,2025-07-20,Souris sans fil,Informatique,1,31.06,31.06,Nouvelle-Aquitaine
+CMD-1148,2025-07-20,Gourde isotherme,Sport,1,21.44,21.44,Occitanie
+CMD-1149,2025-07-20,Gourde isotherme,Sport,1,21.48,21.48,Nouvelle-Aquitaine
+CMD-1150,2025-07-21,Bouilloire,Maison,4,38.63,154.52,Nouvelle-Aquitaine
+CMD-1151,2025-07-21,Coque de protection,Telephonie,3,20.43,61.29,Nouvelle-Aquitaine
+CMD-1152,2025-07-22,Clavier mecanique,Informatique,1,75.75,75.75,Ile-de-France
+CMD-1153,2025-07-22,Ecouteurs Bluetooth,Telephonie,3,91.45,274.35,Occitanie
+CMD-1154,2025-07-22,Gourde isotherme,Sport,4,21.6,86.4,Nouvelle-Aquitaine
+CMD-1155,2025-07-22,Ecouteurs Bluetooth,Telephonie,2,96.29,192.58,Nouvelle-Aquitaine
+CMD-1156,2025-07-23,Ecran 27 pouces,Informatique,4,228.66,914.64,Nouvelle-Aquitaine
+CMD-1157,2025-07-23,Cafetiere,Maison,3,62.66,187.98,Nouvelle-Aquitaine
+CMD-1158,2025-07-24,Halteres 10kg,Sport,4,56.1,224.4,Occitanie
+CMD-1159,2025-07-24,Bouilloire,Maison,4,42.85,171.4,Auvergne-Rhone-Alpes
+CMD-1160,2025-07-24,Ecouteurs Bluetooth,Telephonie,2,95.52,191.04,Hauts-de-France
+CMD-1161,2025-07-24,Ecran 27 pouces,Informatique,4,239.59,958.36,Hauts-de-France
+CMD-1162,2025-07-24,Halteres 10kg,Sport,4,59.15,236.6,Auvergne-Rhone-Alpes
+CMD-1163,2025-07-25,Cafetiere,Maison,4,57.78,231.12,Hauts-de-France
+CMD-1164,2025-07-25,Clavier mecanique,Informatique,4,79.74,318.96,Auvergne-Rhone-Alpes
+CMD-1165,2025-07-25,Souris sans fil,Informatique,3,29.82,89.46,Hauts-de-France
+CMD-1166,2025-07-25,Ecran 27 pouces,Informatique,4,247.03,988.12,Hauts-de-France
+CMD-1167,2025-07-25,Ordinateur portable,Informatique,2,877.24,1754.48,Occitanie
+CMD-1168,2025-07-26,Souris sans fil,Informatique,1,31.47,31.47,Ile-de-France
+CMD-1169,2025-07-26,Halteres 10kg,Sport,3,58.71,176.13,Ile-de-France
+CMD-1170,2025-07-27,Ecran 27 pouces,Informatique,3,229.71,689.13,Auvergne-Rhone-Alpes
+CMD-1171,2025-07-27,Ecouteurs Bluetooth,Telephonie,2,87.49,174.98,Ile-de-France
+CMD-1172,2025-07-27,Halteres 10kg,Sport,4,58.78,235.12,Auvergne-Rhone-Alpes
+CMD-1173,2025-07-28,Montre connectee,Sport,4,147.48,589.92,Ile-de-France
+CMD-1174,2025-07-28,Montre connectee,Sport,2,143.94,287.88,Occitanie
+CMD-1175,2025-07-29,Bouilloire,Maison,3,40.38,121.14,Occitanie
+CMD-1176,2025-07-29,Ecouteurs Bluetooth,Telephonie,4,86.75,347.0,Hauts-de-France
+CMD-1177,2025-07-29,Lampe LED,Maison,3,23.82,71.46,Hauts-de-France
+CMD-1178,2025-07-29,Cafetiere,Maison,1,64.1,64.1,Hauts-de-France
+CMD-1179,2025-07-29,Aspirateur robot,Maison,3,273.97,821.91,Auvergne-Rhone-Alpes
+CMD-1180,2025-07-30,Aspirateur robot,Maison,1,298.88,298.88,Ile-de-France
+CMD-1181,2025-07-30,Bouilloire,Maison,1,41.01,41.01,Auvergne-Rhone-Alpes
+CMD-1182,2025-07-30,Ecran 27 pouces,Informatique,3,240.85,722.55,Auvergne-Rhone-Alpes
+CMD-1183,2025-07-30,Coque de protection,Telephonie,3,20.38,61.14,Occitanie
+CMD-1184,2025-07-30,Chargeur rapide,Telephonie,4,37.65,150.6,Occitanie
+CMD-1185,2025-07-31,Souris sans fil,Informatique,1,29.05,29.05,Auvergne-Rhone-Alpes
+CMD-1186,2025-07-31,Montre connectee,Sport,1,157.92,157.92,Ile-de-France
+CMD-1187,2025-07-31,Cafetiere,Maison,4,59.87,239.48,Occitanie
+CMD-1188,2025-08-01,Montre connectee,Sport,1,155.66,155.66,Hauts-de-France
+CMD-1189,2025-08-01,Ecran 27 pouces,Informatique,2,237.86,475.72,Hauts-de-France
+CMD-1190,2025-08-01,Bouilloire,Maison,1,38.73,38.73,Ile-de-France
+CMD-1191,2025-08-01,Bouilloire,Maison,1,38.51,38.51,Nouvelle-Aquitaine
+CMD-1192,2025-08-01,Ecouteurs Bluetooth,Telephonie,4,89.84,359.36,Nouvelle-Aquitaine
+CMD-1193,2025-08-02,Ecouteurs Bluetooth,Telephonie,1,95.25,95.25,Nouvelle-Aquitaine
+CMD-1194,2025-08-02,Montre connectee,Sport,1,155.96,155.96,Auvergne-Rhone-Alpes
+CMD-1195,2025-08-02,Gourde isotherme,Sport,2,23.35,46.7,Ile-de-France
+CMD-1196,2025-08-02,Lampe LED,Maison,1,25.04,25.04,Auvergne-Rhone-Alpes
+CMD-1197,2025-08-03,Tapis de yoga,Sport,2,36.17,72.34,Nouvelle-Aquitaine
+CMD-1198,2025-08-04,Ecran 27 pouces,Informatique,2,248.07,496.14,Nouvelle-Aquitaine
+CMD-1199,2025-08-05,Clavier mecanique,Informatique,2,79.18,158.36,Auvergne-Rhone-Alpes
+CMD-1200,2025-08-05,Aspirateur robot,Maison,1,276.09,276.09,Auvergne-Rhone-Alpes
+CMD-1201,2025-08-06,Aspirateur robot,Maison,1,290.06,290.06,Ile-de-France
+CMD-1202,2025-08-06,Smartphone,Telephonie,3,631.62,1894.86,Auvergne-Rhone-Alpes
+CMD-1203,2025-08-07,Cafetiere,Maison,2,59.07,118.14,Auvergne-Rhone-Alpes
+CMD-1204,2025-08-07,Tapis de yoga,Sport,1,35.42,35.42,Occitanie
+CMD-1205,2025-08-07,Souris sans fil,Informatique,2,32.19,64.38,Ile-de-France
+CMD-1206,2025-08-07,Bouilloire,Maison,1,38.32,38.32,Hauts-de-France
+CMD-1207,2025-08-07,Gourde isotherme,Sport,1,22.3,22.3,Hauts-de-France
+CMD-1208,2025-08-08,Ecran 27 pouces,Informatique,2,220.46,440.92,Occitanie
+CMD-1209,2025-08-09,Bouilloire,Maison,3,40.36,121.08,Nouvelle-Aquitaine
+CMD-1210,2025-08-09,Tapis de yoga,Sport,1,37.13,37.13,Nouvelle-Aquitaine
+CMD-1211,2025-08-09,Ecouteurs Bluetooth,Telephonie,4,95.89,383.56,Hauts-de-France
+CMD-1212,2025-08-09,Bouilloire,Maison,4,40.16,160.64,Ile-de-France
+CMD-1213,2025-08-09,Bouilloire,Maison,3,41.46,124.38,Occitanie
+CMD-1214,2025-08-10,Tapis de yoga,Sport,1,37.03,37.03,Ile-de-France
+CMD-1215,2025-08-10,Tapis de yoga,Sport,3,36.94,110.82,Nouvelle-Aquitaine
+CMD-1216,2025-08-11,Cafetiere,Maison,4,59.76,239.04,Hauts-de-France
+CMD-1217,2025-08-12,Lampe LED,Maison,3,24.09,72.27,Nouvelle-Aquitaine
+CMD-1218,2025-08-13,Ecouteurs Bluetooth,Telephonie,2,95.41,190.82,Occitanie
+CMD-1219,2025-08-13,Cafetiere,Maison,3,61.48,184.44,Hauts-de-France
+CMD-1220,2025-08-14,Ecran 27 pouces,Informatique,1,223.89,223.89,Occitanie
+CMD-1221,2025-08-14,Lampe LED,Maison,1,24.34,24.34,Auvergne-Rhone-Alpes
+CMD-1222,2025-08-14,Tapis de yoga,Sport,2,36.62,73.24,Ile-de-France
+CMD-1223,2025-08-14,Clavier mecanique,Informatique,4,75.34,301.36,Occitanie
+CMD-1224,2025-08-14,Chargeur rapide,Telephonie,3,36.53,109.59,Nouvelle-Aquitaine
+CMD-1225,2025-08-15,Ordinateur portable,Informatique,2,824.89,1649.78,Nouvelle-Aquitaine
+CMD-1226,2025-08-15,Ordinateur portable,Informatique,3,856.46,2569.38,Hauts-de-France
+CMD-1227,2025-08-15,Gourde isotherme,Sport,4,21.68,86.72,Nouvelle-Aquitaine
+CMD-1228,2025-08-15,Ecran 27 pouces,Informatique,4,221.82,887.28,Nouvelle-Aquitaine
+CMD-1229,2025-08-15,Montre connectee,Sport,1,146.8,146.8,Nouvelle-Aquitaine
+CMD-1230,2025-08-16,Clavier mecanique,Informatique,3,80.47,241.41,Auvergne-Rhone-Alpes
+CMD-1231,2025-08-17,Lampe LED,Maison,1,23.78,23.78,Hauts-de-France
+CMD-1232,2025-08-17,Coque de protection,Telephonie,4,20.38,81.52,Auvergne-Rhone-Alpes
+CMD-1233,2025-08-17,Cafetiere,Maison,4,63.72,254.88,Ile-de-France
+CMD-1234,2025-08-18,Souris sans fil,Informatique,1,31.86,31.86,Nouvelle-Aquitaine
+CMD-1235,2025-08-18,Gourde isotherme,Sport,4,21.73,86.92,Hauts-de-France
+CMD-1236,2025-08-18,Ecran 27 pouces,Informatique,2,242.46,484.92,Nouvelle-Aquitaine
+CMD-1237,2025-08-18,Montre connectee,Sport,1,151.02,151.02,Ile-de-France
+CMD-1238,2025-08-19,Gourde isotherme,Sport,1,22.03,22.03,Occitanie
+CMD-1239,2025-08-19,Aspirateur robot,Maison,3,294.36,883.08,Ile-de-France
+CMD-1240,2025-08-20,Clavier mecanique,Informatique,3,74.67,224.01,Auvergne-Rhone-Alpes
+CMD-1241,2025-08-20,Smartphone,Telephonie,2,589.97,1179.94,Auvergne-Rhone-Alpes
+CMD-1242,2025-08-20,Smartphone,Telephonie,2,644.2,1288.4,Hauts-de-France
+CMD-1243,2025-08-20,Gourde isotherme,Sport,3,23.37,70.11,Occitanie
+CMD-1244,2025-08-20,Ecouteurs Bluetooth,Telephonie,1,90.99,90.99,Occitanie
+CMD-1245,2025-08-21,Ecran 27 pouces,Informatique,1,227.78,227.78,Hauts-de-France
+CMD-1246,2025-08-21,Ordinateur portable,Informatique,3,899.4,2698.2,Ile-de-France
+CMD-1247,2025-08-21,Souris sans fil,Informatique,4,30.76,123.04,Ile-de-France
+CMD-1248,2025-08-22,Chargeur rapide,Telephonie,4,35.53,142.12,Ile-de-France
+CMD-1249,2025-08-22,Tapis de yoga,Sport,3,37.72,113.16,Ile-de-France
+CMD-1250,2025-08-22,Smartphone,Telephonie,2,625.19,1250.38,Hauts-de-France
+CMD-1251,2025-08-22,Chargeur rapide,Telephonie,3,37.43,112.29,Hauts-de-France
+CMD-1252,2025-08-23,Cafetiere,Maison,3,57.51,172.53,Ile-de-France
+CMD-1253,2025-08-23,Montre connectee,Sport,3,156.61,469.83,Nouvelle-Aquitaine
+CMD-1254,2025-08-23,Chargeur rapide,Telephonie,1,35.9,35.9,Auvergne-Rhone-Alpes
+CMD-1255,2025-08-23,Lampe LED,Maison,4,24.17,96.68,Ile-de-France
+CMD-1256,2025-08-24,Montre connectee,Sport,2,155.57,311.14,Nouvelle-Aquitaine
+CMD-1257,2025-08-24,Souris sans fil,Informatique,3,28.57,85.71,Occitanie
+CMD-1258,2025-08-24,Coque de protection,Telephonie,3,21.46,64.38,Hauts-de-France
+CMD-1259,2025-08-25,Coque de protection,Telephonie,2,19.2,38.4,Ile-de-France
+CMD-1260,2025-08-25,Ecran 27 pouces,Informatique,2,236.36,472.72,Auvergne-Rhone-Alpes
+CMD-1261,2025-08-26,Coque de protection,Telephonie,4,19.11,76.44,Occitanie
+CMD-1262,2025-08-26,Ecouteurs Bluetooth,Telephonie,3,94.3,282.9,Hauts-de-France
+CMD-1263,2025-08-27,Chargeur rapide,Telephonie,4,37.36,149.44,Auvergne-Rhone-Alpes
+CMD-1264,2025-08-27,Bouilloire,Maison,4,42.0,168.0,Hauts-de-France
+CMD-1265,2025-08-28,Halteres 10kg,Sport,2,57.98,115.96,Auvergne-Rhone-Alpes
+CMD-1266,2025-08-28,Cafetiere,Maison,4,63.82,255.28,Nouvelle-Aquitaine
+CMD-1267,2025-08-28,Ordinateur portable,Informatique,3,816.77,2450.31,Auvergne-Rhone-Alpes
+CMD-1268,2025-08-28,Bouilloire,Maison,2,42.32,84.64,Ile-de-France
+CMD-1269,2025-08-28,Ecouteurs Bluetooth,Telephonie,3,96.39,289.17,Hauts-de-France
+CMD-1270,2025-08-29,Montre connectee,Sport,2,150.03,300.06,Ile-de-France
+CMD-1271,2025-08-30,Smartphone,Telephonie,3,642.6,1927.8,Occitanie
+CMD-1272,2025-08-30,Coque de protection,Telephonie,1,19.75,19.75,Hauts-de-France
+CMD-1273,2025-08-30,Ecouteurs Bluetooth,Telephonie,4,92.7,370.8,Ile-de-France
+CMD-1274,2025-08-31,Aspirateur robot,Maison,2,285.98,571.96,Nouvelle-Aquitaine
+CMD-1275,2025-09-01,Tapis de yoga,Sport,3,34.33,102.99,Ile-de-France
+CMD-1276,2025-09-01,Clavier mecanique,Informatique,4,77.48,309.92,Nouvelle-Aquitaine
+CMD-1277,2025-09-01,Tapis de yoga,Sport,1,37.06,37.06,Hauts-de-France
+CMD-1278,2025-09-01,Clavier mecanique,Informatique,2,74.09,148.18,Ile-de-France
+CMD-1279,2025-09-01,Aspirateur robot,Maison,4,272.82,1091.28,Ile-de-France
+CMD-1280,2025-09-02,Cafetiere,Maison,1,60.05,60.05,Hauts-de-France
+CMD-1281,2025-09-02,Souris sans fil,Informatique,3,29.49,88.47,Ile-de-France
+CMD-1282,2025-09-02,Cafetiere,Maison,3,58.88,176.64,Ile-de-France
+CMD-1283,2025-09-02,Aspirateur robot,Maison,1,278.82,278.82,Occitanie
+CMD-1284,2025-09-02,Ecouteurs Bluetooth,Telephonie,4,92.89,371.56,Auvergne-Rhone-Alpes
+CMD-1285,2025-09-03,Tapis de yoga,Sport,3,34.17,102.51,Auvergne-Rhone-Alpes
+CMD-1286,2025-09-04,Lampe LED,Maison,4,26.96,107.84,Nouvelle-Aquitaine
+CMD-1287,2025-09-05,Cafetiere,Maison,2,59.23,118.46,Ile-de-France
+CMD-1288,2025-09-05,Lampe LED,Maison,1,26.35,26.35,Hauts-de-France
+CMD-1289,2025-09-05,Gourde isotherme,Sport,4,21.87,87.48,Auvergne-Rhone-Alpes
+CMD-1290,2025-09-05,Gourde isotherme,Sport,3,23.54,70.62,Nouvelle-Aquitaine
+CMD-1291,2025-09-06,Souris sans fil,Informatique,1,30.18,30.18,Auvergne-Rhone-Alpes
+CMD-1292,2025-09-06,Lampe LED,Maison,1,24.01,24.01,Occitanie
+CMD-1293,2025-09-06,Bouilloire,Maison,4,38.87,155.48,Hauts-de-France
+CMD-1294,2025-09-07,Tapis de yoga,Sport,3,36.05,108.15,Hauts-de-France
+CMD-1295,2025-09-07,Cafetiere,Maison,1,62.24,62.24,Hauts-de-France
+CMD-1296,2025-09-07,Aspirateur robot,Maison,1,271.2,271.2,Nouvelle-Aquitaine
+CMD-1297,2025-09-08,Clavier mecanique,Informatique,1,73.55,73.55,Occitanie
+CMD-1298,2025-09-08,Bouilloire,Maison,1,41.15,41.15,Hauts-de-France
+CMD-1299,2025-09-08,Lampe LED,Maison,4,26.23,104.92,Nouvelle-Aquitaine
+CMD-1300,2025-09-08,Chargeur rapide,Telephonie,4,34.68,138.72,Occitanie
+CMD-1301,2025-09-09,Ordinateur portable,Informatique,2,862.64,1725.28,Hauts-de-France
+CMD-1302,2025-09-09,Ecran 27 pouces,Informatique,3,239.55,718.65,Auvergne-Rhone-Alpes
+CMD-1303,2025-09-10,Bouilloire,Maison,2,38.64,77.28,Ile-de-France
+CMD-1304,2025-09-10,Halteres 10kg,Sport,4,59.38,237.52,Occitanie
+CMD-1305,2025-09-10,Cafetiere,Maison,3,63.95,191.85,Auvergne-Rhone-Alpes
+CMD-1306,2025-09-10,Chargeur rapide,Telephonie,2,33.8,67.6,Auvergne-Rhone-Alpes
+CMD-1307,2025-09-10,Coque de protection,Telephonie,4,19.07,76.28,Nouvelle-Aquitaine
+CMD-1308,2025-09-11,Bouilloire,Maison,2,41.18,82.36,Ile-de-France
+CMD-1309,2025-09-11,Ecran 27 pouces,Informatique,4,248.39,993.56,Hauts-de-France
+CMD-1310,2025-09-11,Gourde isotherme,Sport,1,21.26,21.26,Occitanie
+CMD-1311,2025-09-11,Souris sans fil,Informatique,4,31.15,124.6,Occitanie
+CMD-1312,2025-09-11,Coque de protection,Telephonie,2,20.12,40.24,Ile-de-France
+CMD-1313,2025-09-12,Chargeur rapide,Telephonie,2,33.99,67.98,Auvergne-Rhone-Alpes
+CMD-1314,2025-09-13,Cafetiere,Maison,3,58.53,175.59,Nouvelle-Aquitaine
+CMD-1315,2025-09-13,Aspirateur robot,Maison,3,288.37,865.11,Ile-de-France
+CMD-1316,2025-09-13,Coque de protection,Telephonie,2,20.71,41.42,Nouvelle-Aquitaine
+CMD-1317,2025-09-14,Ordinateur portable,Informatique,1,812.52,812.52,Nouvelle-Aquitaine
+CMD-1318,2025-09-14,Aspirateur robot,Maison,4,288.5,1154.0,Ile-de-France
+CMD-1319,2025-09-14,Montre connectee,Sport,3,151.92,455.76,Hauts-de-France
+CMD-1320,2025-09-15,Tapis de yoga,Sport,1,33.97,33.97,Hauts-de-France
+CMD-1321,2025-09-15,Gourde isotherme,Sport,2,21.87,43.74,Auvergne-Rhone-Alpes
+CMD-1322,2025-09-15,Lampe LED,Maison,3,26.92,80.76,Auvergne-Rhone-Alpes
+CMD-1323,2025-09-16,Ecran 27 pouces,Informatique,2,232.45,464.9,Occitanie
+CMD-1324,2025-09-16,Halteres 10kg,Sport,2,52.94,105.88,Occitanie
+CMD-1325,2025-09-16,Gourde isotherme,Sport,2,23.65,47.3,Auvergne-Rhone-Alpes
+CMD-1326,2025-09-17,Aspirateur robot,Maison,2,284.14,568.28,Nouvelle-Aquitaine
+CMD-1327,2025-09-17,Gourde isotherme,Sport,3,22.32,66.96,Ile-de-France
+CMD-1328,2025-09-17,Gourde isotherme,Sport,2,21.52,43.04,Occitanie
+CMD-1329,2025-09-18,Ecran 27 pouces,Informatique,4,236.37,945.48,Hauts-de-France
+CMD-1330,2025-09-19,Ordinateur portable,Informatique,4,822.3,3289.2,Occitanie
+CMD-1331,2025-09-19,Bouilloire,Maison,3,38.24,114.72,Ile-de-France
+CMD-1332,2025-09-19,Chargeur rapide,Telephonie,3,33.58,100.74,Nouvelle-Aquitaine
+CMD-1333,2025-09-20,Cafetiere,Maison,2,64.61,129.22,Hauts-de-France
+CMD-1334,2025-09-20,Lampe LED,Maison,3,26.2,78.6,Auvergne-Rhone-Alpes
+CMD-1335,2025-09-20,Tapis de yoga,Sport,1,33.43,33.43,Occitanie
+CMD-1336,2025-09-20,Gourde isotherme,Sport,2,22.63,45.26,Nouvelle-Aquitaine
+CMD-1337,2025-09-21,Lampe LED,Maison,2,25.03,50.06,Nouvelle-Aquitaine
+CMD-1338,2025-09-21,Lampe LED,Maison,4,26.05,104.2,Occitanie
+CMD-1339,2025-09-22,Ecran 27 pouces,Informatique,3,238.65,715.95,Hauts-de-France
+CMD-1340,2025-09-22,Cafetiere,Maison,4,59.07,236.28,Nouvelle-Aquitaine
+CMD-1341,2025-09-22,Smartphone,Telephonie,4,583.3,2333.2,Nouvelle-Aquitaine
+CMD-1342,2025-09-22,Halteres 10kg,Sport,2,52.48,104.96,Ile-de-France
+CMD-1343,2025-09-23,Souris sans fil,Informatique,3,30.13,90.39,Hauts-de-France
+CMD-1344,2025-09-23,Ecouteurs Bluetooth,Telephonie,4,95.71,382.84,Ile-de-France
+CMD-1345,2025-09-24,Chargeur rapide,Telephonie,4,35.64,142.56,Occitanie
+CMD-1346,2025-09-24,Ecouteurs Bluetooth,Telephonie,3,91.89,275.67,Occitanie
+CMD-1347,2025-09-25,Halteres 10kg,Sport,2,54.24,108.48,Occitanie
+CMD-1348,2025-09-25,Chargeur rapide,Telephonie,3,36.46,109.38,Hauts-de-France
+CMD-1349,2025-09-25,Bouilloire,Maison,3,40.91,122.73,Occitanie
+CMD-1350,2025-09-25,Cafetiere,Maison,4,63.99,255.96,Hauts-de-France
+CMD-1351,2025-09-25,Aspirateur robot,Maison,3,267.53,802.59,Ile-de-France
+CMD-1352,2025-09-26,Montre connectee,Sport,4,146.67,586.68,Nouvelle-Aquitaine
+CMD-1353,2025-09-26,Lampe LED,Maison,2,24.1,48.2,Nouvelle-Aquitaine
+CMD-1354,2025-09-26,Coque de protection,Telephonie,1,20.74,20.74,Nouvelle-Aquitaine
+CMD-1355,2025-09-27,Smartphone,Telephonie,1,602.24,602.24,Hauts-de-France
+CMD-1356,2025-09-27,Clavier mecanique,Informatique,1,80.65,80.65,Auvergne-Rhone-Alpes
+CMD-1357,2025-09-28,Gourde isotherme,Sport,2,23.06,46.12,Occitanie
+CMD-1358,2025-09-28,Lampe LED,Maison,1,26.7,26.7,Ile-de-France
+CMD-1359,2025-09-28,Smartphone,Telephonie,2,602.6,1205.2,Auvergne-Rhone-Alpes
+CMD-1360,2025-09-28,Souris sans fil,Informatique,4,29.23,116.92,Occitanie
+CMD-1361,2025-09-29,Ecran 27 pouces,Informatique,1,246.26,246.26,Occitanie
+CMD-1362,2025-09-30,Gourde isotherme,Sport,2,23.33,46.66,Hauts-de-France
+CMD-1363,2025-09-30,Aspirateur robot,Maison,1,278.04,278.04,Hauts-de-France
+CMD-1364,2025-09-30,Aspirateur robot,Maison,1,292.81,292.81,Occitanie
+CMD-1365,2025-10-01,Coque de protection,Telephonie,4,21.15,84.6,Nouvelle-Aquitaine
+CMD-1366,2025-10-01,Cafetiere,Maison,4,62.22,248.88,Auvergne-Rhone-Alpes
+CMD-1367,2025-10-01,Ecouteurs Bluetooth,Telephonie,3,96.45,289.35,Ile-de-France
+CMD-1368,2025-10-01,Bouilloire,Maison,2,40.32,80.64,Occitanie
+CMD-1369,2025-10-01,Lampe LED,Maison,1,24.6,24.6,Occitanie
+CMD-1370,2025-10-02,Ordinateur portable,Informatique,4,841.4,3365.6,Hauts-de-France
+CMD-1371,2025-10-02,Cafetiere,Maison,3,59.87,179.61,Auvergne-Rhone-Alpes
+CMD-1372,2025-10-03,Ecouteurs Bluetooth,Telephonie,2,90.82,181.64,Nouvelle-Aquitaine
+CMD-1373,2025-10-03,Bouilloire,Maison,4,41.94,167.76,Auvergne-Rhone-Alpes
+CMD-1374,2025-10-04,Souris sans fil,Informatique,3,28.8,86.4,Nouvelle-Aquitaine
+CMD-1375,2025-10-04,Ordinateur portable,Informatique,2,870.78,1741.56,Auvergne-Rhone-Alpes
+CMD-1376,2025-10-05,Bouilloire,Maison,1,41.54,41.54,Nouvelle-Aquitaine
+CMD-1377,2025-10-05,Tapis de yoga,Sport,4,36.93,147.72,Hauts-de-France
+CMD-1378,2025-10-06,Gourde isotherme,Sport,1,22.5,22.5,Occitanie
+CMD-1379,2025-10-06,Souris sans fil,Informatique,3,31.68,95.04,Auvergne-Rhone-Alpes
+CMD-1380,2025-10-07,Ordinateur portable,Informatique,4,845.57,3382.28,Ile-de-France
+CMD-1381,2025-10-07,Ordinateur portable,Informatique,4,811.01,3244.04,Hauts-de-France
+CMD-1382,2025-10-07,Coque de protection,Telephonie,4,19.97,79.88,Hauts-de-France
+CMD-1383,2025-10-07,Gourde isotherme,Sport,4,21.13,84.52,Nouvelle-Aquitaine
+CMD-1384,2025-10-07,Chargeur rapide,Telephonie,1,34.06,34.06,Nouvelle-Aquitaine
+CMD-1385,2025-10-08,Coque de protection,Telephonie,1,20.97,20.97,Occitanie
+CMD-1386,2025-10-08,Gourde isotherme,Sport,4,23.25,93.0,Auvergne-Rhone-Alpes
+CMD-1387,2025-10-08,Montre connectee,Sport,2,147.88,295.76,Ile-de-France
+CMD-1388,2025-10-08,Souris sans fil,Informatique,1,29.44,29.44,Ile-de-France
+CMD-1389,2025-10-09,Souris sans fil,Informatique,1,29.45,29.45,Ile-de-France
+CMD-1390,2025-10-10,Halteres 10kg,Sport,2,57.64,115.28,Ile-de-France
+CMD-1391,2025-10-10,Chargeur rapide,Telephonie,2,36.96,73.92,Nouvelle-Aquitaine
+CMD-1392,2025-10-10,Lampe LED,Maison,2,24.73,49.46,Auvergne-Rhone-Alpes
+CMD-1393,2025-10-10,Ecouteurs Bluetooth,Telephonie,3,88.72,266.16,Nouvelle-Aquitaine
+CMD-1394,2025-10-11,Ecouteurs Bluetooth,Telephonie,4,86.05,344.2,Occitanie
+CMD-1395,2025-10-11,Montre connectee,Sport,4,150.46,601.84,Occitanie
+CMD-1396,2025-10-11,Halteres 10kg,Sport,4,53.97,215.88,Auvergne-Rhone-Alpes
+CMD-1397,2025-10-11,Aspirateur robot,Maison,4,299.3,1197.2,Nouvelle-Aquitaine
+CMD-1398,2025-10-11,Gourde isotherme,Sport,2,22.01,44.02,Occitanie
+CMD-1399,2025-10-12,Cafetiere,Maison,4,63.61,254.44,Ile-de-France
+CMD-1400,2025-10-12,Smartphone,Telephonie,3,599.42,1798.26,Nouvelle-Aquitaine
+CMD-1401,2025-10-13,Ordinateur portable,Informatique,2,896.41,1792.82,Nouvelle-Aquitaine
+CMD-1402,2025-10-13,Ecouteurs Bluetooth,Telephonie,2,95.67,191.34,Occitanie
+CMD-1403,2025-10-13,Cafetiere,Maison,2,64.31,128.62,Ile-de-France
+CMD-1404,2025-10-13,Halteres 10kg,Sport,2,55.09,110.18,Auvergne-Rhone-Alpes
+CMD-1405,2025-10-13,Lampe LED,Maison,4,25.27,101.08,Occitanie
+CMD-1406,2025-10-14,Lampe LED,Maison,4,25.26,101.04,Hauts-de-France
+CMD-1407,2025-10-14,Aspirateur robot,Maison,3,277.39,832.17,Ile-de-France
+CMD-1408,2025-10-14,Coque de protection,Telephonie,1,19.68,19.68,Nouvelle-Aquitaine
+CMD-1409,2025-10-15,Montre connectee,Sport,2,146.33,292.66,Auvergne-Rhone-Alpes
+CMD-1410,2025-10-15,Halteres 10kg,Sport,4,56.19,224.76,Occitanie
+CMD-1411,2025-10-15,Bouilloire,Maison,4,40.4,161.6,Occitanie
+CMD-1412,2025-10-15,Coque de protection,Telephonie,4,19.48,77.92,Nouvelle-Aquitaine
+CMD-1413,2025-10-15,Ordinateur portable,Informatique,1,911.94,911.94,Ile-de-France
+CMD-1414,2025-10-16,Halteres 10kg,Sport,2,52.74,105.48,Auvergne-Rhone-Alpes
+CMD-1415,2025-10-17,Ecouteurs Bluetooth,Telephonie,3,86.21,258.63,Nouvelle-Aquitaine
+CMD-1416,2025-10-18,Tapis de yoga,Sport,1,35.67,35.67,Hauts-de-France
+CMD-1417,2025-10-18,Ordinateur portable,Informatique,3,866.7,2600.1,Occitanie
+CMD-1418,2025-10-18,Souris sans fil,Informatique,2,28.92,57.84,Ile-de-France
+CMD-1419,2025-10-18,Coque de protection,Telephonie,2,20.61,41.22,Occitanie
+CMD-1420,2025-10-19,Bouilloire,Maison,1,39.94,39.94,Hauts-de-France
+CMD-1421,2025-10-19,Halteres 10kg,Sport,2,54.39,108.78,Ile-de-France
+CMD-1422,2025-10-19,Ordinateur portable,Informatique,4,849.41,3397.64,Nouvelle-Aquitaine
+CMD-1423,2025-10-20,Ordinateur portable,Informatique,2,816.64,1633.28,Hauts-de-France
+CMD-1424,2025-10-20,Cafetiere,Maison,1,58.79,58.79,Nouvelle-Aquitaine
+CMD-1425,2025-10-20,Montre connectee,Sport,1,160.52,160.52,Occitanie
+CMD-1426,2025-10-20,Clavier mecanique,Informatique,3,71.4,214.2,Auvergne-Rhone-Alpes
+CMD-1427,2025-10-21,Ecouteurs Bluetooth,Telephonie,1,89.0,89.0,Nouvelle-Aquitaine
+CMD-1428,2025-10-21,Ecouteurs Bluetooth,Telephonie,3,89.99,269.97,Auvergne-Rhone-Alpes
+CMD-1429,2025-10-21,Ecran 27 pouces,Informatique,1,221.42,221.42,Auvergne-Rhone-Alpes
+CMD-1430,2025-10-21,Ecran 27 pouces,Informatique,4,247.47,989.88,Occitanie
+CMD-1431,2025-10-21,Ecran 27 pouces,Informatique,4,233.17,932.68,Occitanie
+CMD-1432,2025-10-22,Gourde isotherme,Sport,2,22.84,45.68,Hauts-de-France
+CMD-1433,2025-10-22,Ecran 27 pouces,Informatique,2,239.82,479.64,Ile-de-France
+CMD-1434,2025-10-22,Aspirateur robot,Maison,4,291.91,1167.64,Auvergne-Rhone-Alpes
+CMD-1435,2025-10-22,Montre connectee,Sport,3,144.58,433.74,Ile-de-France
+CMD-1436,2025-10-22,Bouilloire,Maison,3,41.96,125.88,Ile-de-France
+CMD-1437,2025-10-23,Clavier mecanique,Informatique,4,75.63,302.52,Nouvelle-Aquitaine
+CMD-1438,2025-10-23,Tapis de yoga,Sport,1,33.66,33.66,Nouvelle-Aquitaine
+CMD-1439,2025-10-24,Bouilloire,Maison,1,39.52,39.52,Hauts-de-France
+CMD-1440,2025-10-25,Coque de protection,Telephonie,4,19.44,77.76,Occitanie
+CMD-1441,2025-10-26,Bouilloire,Maison,2,38.33,76.66,Hauts-de-France
+CMD-1442,2025-10-26,Bouilloire,Maison,3,40.52,121.56,Ile-de-France
+CMD-1443,2025-10-26,Lampe LED,Maison,2,26.09,52.18,Hauts-de-France
+CMD-1444,2025-10-27,Ecouteurs Bluetooth,Telephonie,1,87.09,87.09,Ile-de-France
+CMD-1445,2025-10-27,Montre connectee,Sport,4,158.18,632.72,Occitanie
+CMD-1446,2025-10-27,Montre connectee,Sport,4,158.4,633.6,Nouvelle-Aquitaine
+CMD-1447,2025-10-27,Chargeur rapide,Telephonie,3,35.99,107.97,Auvergne-Rhone-Alpes
+CMD-1448,2025-10-27,Montre connectee,Sport,2,161.31,322.62,Occitanie
+CMD-1449,2025-10-28,Halteres 10kg,Sport,3,54.94,164.82,Hauts-de-France
+CMD-1450,2025-10-28,Cafetiere,Maison,2,61.62,123.24,Nouvelle-Aquitaine
+CMD-1451,2025-10-28,Smartphone,Telephonie,4,643.55,2574.2,Auvergne-Rhone-Alpes
+CMD-1452,2025-10-29,Cafetiere,Maison,4,62.25,249.0,Auvergne-Rhone-Alpes
+CMD-1453,2025-10-29,Aspirateur robot,Maison,3,289.98,869.94,Hauts-de-France
+CMD-1454,2025-10-29,Tapis de yoga,Sport,4,37.76,151.04,Hauts-de-France
+CMD-1455,2025-10-29,Gourde isotherme,Sport,1,23.16,23.16,Occitanie
+CMD-1456,2025-10-30,Ordinateur portable,Informatique,2,880.16,1760.32,Occitanie
+CMD-1457,2025-10-30,Smartphone,Telephonie,4,645.41,2581.64,Occitanie
+CMD-1458,2025-10-30,Tapis de yoga,Sport,1,33.7,33.7,Auvergne-Rhone-Alpes
+CMD-1459,2025-10-30,Ecouteurs Bluetooth,Telephonie,3,90.08,270.24,Nouvelle-Aquitaine
+CMD-1460,2025-10-30,Chargeur rapide,Telephonie,1,35.45,35.45,Occitanie
+CMD-1461,2025-10-31,Ordinateur portable,Informatique,2,845.99,1691.98,Occitanie
+CMD-1462,2025-10-31,Halteres 10kg,Sport,4,54.74,218.96,Ile-de-France
+CMD-1463,2025-10-31,Gourde isotherme,Sport,3,21.09,63.27,Ile-de-France
+CMD-1464,2025-10-31,Ordinateur portable,Informatique,3,879.1,2637.3,Auvergne-Rhone-Alpes
+CMD-1465,2025-11-01,Coque de protection,Telephonie,3,20.46,61.38,Hauts-de-France
+CMD-1466,2025-11-01,Ecouteurs Bluetooth,Telephonie,2,87.68,175.36,Hauts-de-France
+CMD-1467,2025-11-02,Clavier mecanique,Informatique,4,77.02,308.08,Hauts-de-France
+CMD-1468,2025-11-02,Clavier mecanique,Informatique,2,73.96,147.92,Ile-de-France
+CMD-1469,2025-11-02,Clavier mecanique,Informatique,3,74.43,223.29,Hauts-de-France
+CMD-1470,2025-11-02,Ecran 27 pouces,Informatique,4,234.28,937.12,Occitanie
+CMD-1471,2025-11-03,Gourde isotherme,Sport,1,21.9,21.9,Hauts-de-France
+CMD-1472,2025-11-03,Chargeur rapide,Telephonie,1,36.31,36.31,Occitanie
+CMD-1473,2025-11-03,Clavier mecanique,Informatique,3,72.39,217.17,Occitanie
+CMD-1474,2025-11-03,Ecouteurs Bluetooth,Telephonie,4,92.48,369.92,Nouvelle-Aquitaine
+CMD-1475,2025-11-03,Gourde isotherme,Sport,2,22.29,44.58,Nouvelle-Aquitaine
+CMD-1476,2025-11-04,Ecouteurs Bluetooth,Telephonie,3,87.14,261.42,Occitanie
+CMD-1477,2025-11-04,Tapis de yoga,Sport,3,37.58,112.74,Hauts-de-France
+CMD-1478,2025-11-05,Ecouteurs Bluetooth,Telephonie,4,90.29,361.16,Hauts-de-France
+CMD-1479,2025-11-05,Gourde isotherme,Sport,4,21.38,85.52,Nouvelle-Aquitaine
+CMD-1480,2025-11-06,Chargeur rapide,Telephonie,1,34.5,34.5,Nouvelle-Aquitaine
+CMD-1481,2025-11-07,Ecouteurs Bluetooth,Telephonie,4,91.93,367.72,Ile-de-France
+CMD-1482,2025-11-07,Ecran 27 pouces,Informatique,3,234.71,704.13,Ile-de-France
+CMD-1483,2025-11-07,Halteres 10kg,Sport,4,52.98,211.92,Auvergne-Rhone-Alpes
+CMD-1484,2025-11-08,Souris sans fil,Informatique,3,29.86,89.58,Ile-de-France
+CMD-1485,2025-11-08,Tapis de yoga,Sport,2,34.2,68.4,Nouvelle-Aquitaine
+CMD-1486,2025-11-08,Bouilloire,Maison,2,41.2,82.4,Auvergne-Rhone-Alpes
+CMD-1487,2025-11-09,Ecran 27 pouces,Informatique,3,236.35,709.05,Auvergne-Rhone-Alpes
+CMD-1488,2025-11-09,Lampe LED,Maison,3,25.61,76.83,Nouvelle-Aquitaine
+CMD-1489,2025-11-10,Ecouteurs Bluetooth,Telephonie,1,97.11,97.11,Auvergne-Rhone-Alpes
+CMD-1490,2025-11-11,Coque de protection,Telephonie,3,21.15,63.45,Hauts-de-France
+CMD-1491,2025-11-11,Halteres 10kg,Sport,3,56.74,170.22,Hauts-de-France
+CMD-1492,2025-11-12,Ordinateur portable,Informatique,4,864.48,3457.92,Occitanie
+CMD-1493,2025-11-12,Bouilloire,Maison,4,39.7,158.8,Ile-de-France
+CMD-1494,2025-11-12,Souris sans fil,Informatique,3,31.82,95.46,Nouvelle-Aquitaine
+CMD-1495,2025-11-12,Halteres 10kg,Sport,4,58.15,232.6,Hauts-de-France
+CMD-1496,2025-11-13,Lampe LED,Maison,3,25.53,76.59,Auvergne-Rhone-Alpes
+CMD-1497,2025-11-13,Montre connectee,Sport,1,143.4,143.4,Hauts-de-France
+CMD-1498,2025-11-13,Ordinateur portable,Informatique,2,856.26,1712.52,Ile-de-France
+CMD-1499,2025-11-14,Coque de protection,Telephonie,3,19.41,58.23,Occitanie
+CMD-1500,2025-11-14,Ecran 27 pouces,Informatique,3,220.96,662.88,Auvergne-Rhone-Alpes
+CMD-1501,2025-11-14,Souris sans fil,Informatique,3,31.33,93.99,Auvergne-Rhone-Alpes
+CMD-1502,2025-11-14,Tapis de yoga,Sport,1,33.25,33.25,Hauts-de-France
+CMD-1503,2025-11-15,Coque de protection,Telephonie,4,19.02,76.08,Occitanie
+CMD-1504,2025-11-16,Halteres 10kg,Sport,4,52.76,211.04,Hauts-de-France
+CMD-1505,2025-11-17,Ordinateur portable,Informatique,3,848.12,2544.36,Occitanie
+CMD-1506,2025-11-18,Halteres 10kg,Sport,2,52.74,105.48,Nouvelle-Aquitaine
+CMD-1507,2025-11-18,Clavier mecanique,Informatique,4,74.67,298.68,Auvergne-Rhone-Alpes
+CMD-1508,2025-11-19,Gourde isotherme,Sport,2,21.15,42.3,Ile-de-France
+CMD-1509,2025-11-19,Smartphone,Telephonie,4,597.42,2389.68,Hauts-de-France
+CMD-1510,2025-11-20,Coque de protection,Telephonie,3,20.68,62.04,Auvergne-Rhone-Alpes
+CMD-1511,2025-11-20,Cafetiere,Maison,3,58.6,175.8,Nouvelle-Aquitaine
+CMD-1512,2025-11-20,Ecouteurs Bluetooth,Telephonie,3,93.06,279.18,Auvergne-Rhone-Alpes
+CMD-1513,2025-11-21,Tapis de yoga,Sport,2,35.52,71.04,Nouvelle-Aquitaine
+CMD-1514,2025-11-21,Ordinateur portable,Informatique,3,910.7,2732.1,Auvergne-Rhone-Alpes
+CMD-1515,2025-11-21,Gourde isotherme,Sport,3,22.46,67.38,Auvergne-Rhone-Alpes
+CMD-1516,2025-11-21,Tapis de yoga,Sport,1,35.92,35.92,Ile-de-France
+CMD-1517,2025-11-22,Smartphone,Telephonie,1,644.0,644.0,Hauts-de-France
+CMD-1518,2025-11-22,Bouilloire,Maison,4,41.65,166.6,Ile-de-France
+CMD-1519,2025-11-22,Chargeur rapide,Telephonie,1,34.66,34.66,Nouvelle-Aquitaine
+CMD-1520,2025-11-23,Chargeur rapide,Telephonie,4,35.92,143.68,Ile-de-France
+CMD-1521,2025-11-23,Bouilloire,Maison,2,38.3,76.6,Ile-de-France
+CMD-1522,2025-11-24,Souris sans fil,Informatique,1,29.71,29.71,Auvergne-Rhone-Alpes
+CMD-1523,2025-11-24,Ordinateur portable,Informatique,2,885.02,1770.04,Auvergne-Rhone-Alpes
+CMD-1524,2025-11-24,Montre connectee,Sport,3,145.76,437.28,Auvergne-Rhone-Alpes
+CMD-1525,2025-11-24,Cafetiere,Maison,1,59.61,59.61,Hauts-de-France
+CMD-1526,2025-11-25,Ecran 27 pouces,Informatique,1,233.33,233.33,Nouvelle-Aquitaine
+CMD-1527,2025-11-25,Cafetiere,Maison,4,63.7,254.8,Auvergne-Rhone-Alpes
+CMD-1528,2025-11-25,Aspirateur robot,Maison,3,294.15,882.45,Nouvelle-Aquitaine
+CMD-1529,2025-11-26,Smartphone,Telephonie,1,636.98,636.98,Ile-de-France
+CMD-1530,2025-11-27,Souris sans fil,Informatique,3,29.99,89.97,Auvergne-Rhone-Alpes
+CMD-1531,2025-11-27,Smartphone,Telephonie,4,587.51,2350.04,Auvergne-Rhone-Alpes
+CMD-1532,2025-11-28,Lampe LED,Maison,1,25.61,25.61,Ile-de-France
+CMD-1533,2025-11-28,Clavier mecanique,Informatique,2,79.09,158.18,Ile-de-France
+CMD-1534,2025-11-28,Tapis de yoga,Sport,4,37.19,148.76,Occitanie
+CMD-1535,2025-11-28,Cafetiere,Maison,4,57.06,228.24,Auvergne-Rhone-Alpes
+CMD-1536,2025-11-29,Aspirateur robot,Maison,4,279.41,1117.64,Hauts-de-France
+CMD-1537,2025-11-29,Coque de protection,Telephonie,2,19.02,38.04,Hauts-de-France
+CMD-1538,2025-11-29,Clavier mecanique,Informatique,3,77.45,232.35,Ile-de-France
+CMD-1539,2025-11-30,Souris sans fil,Informatique,3,28.91,86.73,Nouvelle-Aquitaine
+CMD-1540,2025-11-30,Ecouteurs Bluetooth,Telephonie,4,96.75,387.0,Auvergne-Rhone-Alpes
+CMD-1541,2025-11-30,Cafetiere,Maison,1,64.19,64.19,Nouvelle-Aquitaine
+CMD-1542,2025-12-01,Bouilloire,Maison,1,41.02,41.02,Nouvelle-Aquitaine
+CMD-1543,2025-12-01,Ecouteurs Bluetooth,Telephonie,1,92.43,92.43,Ile-de-France
+CMD-1544,2025-12-01,Halteres 10kg,Sport,2,54.34,108.68,Occitanie
+CMD-1545,2025-12-01,Montre connectee,Sport,3,151.33,453.99,Auvergne-Rhone-Alpes
+CMD-1546,2025-12-02,Coque de protection,Telephonie,1,19.4,19.4,Auvergne-Rhone-Alpes
+CMD-1547,2025-12-03,Montre connectee,Sport,4,144.85,579.4,Occitanie
+CMD-1548,2025-12-03,Ecouteurs Bluetooth,Telephonie,3,90.92,272.76,Ile-de-France
+CMD-1549,2025-12-03,Clavier mecanique,Informatique,3,79.31,237.93,Nouvelle-Aquitaine
+CMD-1550,2025-12-03,Clavier mecanique,Informatique,3,72.7,218.1,Auvergne-Rhone-Alpes
+CMD-1551,2025-12-04,Tapis de yoga,Sport,3,34.43,103.29,Auvergne-Rhone-Alpes
+CMD-1552,2025-12-04,Souris sans fil,Informatique,4,30.67,122.68,Nouvelle-Aquitaine
+CMD-1553,2025-12-04,Smartphone,Telephonie,4,577.95,2311.8,Auvergne-Rhone-Alpes
+CMD-1554,2025-12-05,Ordinateur portable,Informatique,2,821.94,1643.88,Hauts-de-France
+CMD-1555,2025-12-06,Ecran 27 pouces,Informatique,1,219.15,219.15,Ile-de-France
+CMD-1556,2025-12-06,Ecouteurs Bluetooth,Telephonie,2,86.58,173.16,Occitanie
+CMD-1557,2025-12-06,Ordinateur portable,Informatique,4,813.1,3252.4,Nouvelle-Aquitaine
+CMD-1558,2025-12-07,Gourde isotherme,Sport,1,21.99,21.99,Hauts-de-France
+CMD-1559,2025-12-07,Chargeur rapide,Telephonie,2,37.38,74.76,Occitanie
+CMD-1560,2025-12-07,Bouilloire,Maison,2,38.18,76.36,Nouvelle-Aquitaine
+CMD-1561,2025-12-07,Chargeur rapide,Telephonie,4,35.12,140.48,Nouvelle-Aquitaine
+CMD-1562,2025-12-08,Ordinateur portable,Informatique,3,849.82,2549.46,Hauts-de-France
+CMD-1563,2025-12-08,Coque de protection,Telephonie,1,21.57,21.57,Occitanie
+CMD-1564,2025-12-08,Gourde isotherme,Sport,3,23.51,70.53,Nouvelle-Aquitaine
+CMD-1565,2025-12-08,Bouilloire,Maison,3,38.94,116.82,Occitanie
+CMD-1566,2025-12-09,Smartphone,Telephonie,3,574.57,1723.71,Hauts-de-France
+CMD-1567,2025-12-09,Aspirateur robot,Maison,2,269.64,539.28,Auvergne-Rhone-Alpes
+CMD-1568,2025-12-09,Cafetiere,Maison,2,61.49,122.98,Hauts-de-France
+CMD-1569,2025-12-09,Aspirateur robot,Maison,2,274.61,549.22,Occitanie
+CMD-1570,2025-12-09,Cafetiere,Maison,3,64.39,193.17,Nouvelle-Aquitaine
+CMD-1571,2025-12-10,Ecouteurs Bluetooth,Telephonie,3,87.55,262.65,Ile-de-France
+CMD-1572,2025-12-10,Ordinateur portable,Informatique,2,873.98,1747.96,Ile-de-France
+CMD-1573,2025-12-11,Tapis de yoga,Sport,3,37.43,112.29,Auvergne-Rhone-Alpes
+CMD-1574,2025-12-11,Chargeur rapide,Telephonie,2,37.43,74.86,Occitanie
+CMD-1575,2025-12-11,Ordinateur portable,Informatique,2,872.32,1744.64,Auvergne-Rhone-Alpes
+CMD-1576,2025-12-11,Ecran 27 pouces,Informatique,1,229.67,229.67,Hauts-de-France
+CMD-1577,2025-12-11,Ecran 27 pouces,Informatique,3,228.15,684.45,Auvergne-Rhone-Alpes
+CMD-1578,2025-12-12,Montre connectee,Sport,2,156.29,312.58,Nouvelle-Aquitaine
+CMD-1579,2025-12-12,Aspirateur robot,Maison,2,279.77,559.54,Occitanie
+CMD-1580,2025-12-12,Coque de protection,Telephonie,1,21.47,21.47,Nouvelle-Aquitaine
+CMD-1581,2025-12-12,Tapis de yoga,Sport,2,35.99,71.98,Nouvelle-Aquitaine
+CMD-1582,2025-12-13,Souris sans fil,Informatique,2,29.79,59.58,Ile-de-France
+CMD-1583,2025-12-13,Chargeur rapide,Telephonie,3,34.01,102.03,Ile-de-France
+CMD-1584,2025-12-14,Tapis de yoga,Sport,3,34.2,102.6,Ile-de-France
+CMD-1585,2025-12-14,Lampe LED,Maison,1,26.09,26.09,Ile-de-France
+CMD-1586,2025-12-14,Gourde isotherme,Sport,4,23.67,94.68,Hauts-de-France
+CMD-1587,2025-12-15,Montre connectee,Sport,4,144.48,577.92,Hauts-de-France
+CMD-1588,2025-12-15,Coque de protection,Telephonie,4,19.19,76.76,Ile-de-France
+CMD-1589,2025-12-15,Cafetiere,Maison,3,59.04,177.12,Ile-de-France
+CMD-1590,2025-12-15,Ecran 27 pouces,Informatique,2,245.05,490.1,Auvergne-Rhone-Alpes
+CMD-1591,2025-12-16,Ecran 27 pouces,Informatique,4,239.56,958.24,Hauts-de-France
+CMD-1592,2025-12-17,Halteres 10kg,Sport,1,52.97,52.97,Auvergne-Rhone-Alpes
+CMD-1593,2025-12-17,Ecouteurs Bluetooth,Telephonie,3,93.23,279.69,Occitanie
+CMD-1594,2025-12-18,Ordinateur portable,Informatique,4,870.68,3482.72,Hauts-de-France
+CMD-1595,2025-12-18,Smartphone,Telephonie,3,570.3,1710.9,Ile-de-France
+CMD-1596,2025-12-19,Halteres 10kg,Sport,1,52.43,52.43,Auvergne-Rhone-Alpes
+CMD-1597,2025-12-19,Cafetiere,Maison,4,63.58,254.32,Occitanie
+CMD-1598,2025-12-19,Gourde isotherme,Sport,4,23.46,93.84,Occitanie
+CMD-1599,2025-12-20,Halteres 10kg,Sport,3,58.58,175.74,Occitanie
+CMD-1600,2025-12-21,Tapis de yoga,Sport,3,35.25,105.75,Occitanie
+CMD-1601,2025-12-21,Chargeur rapide,Telephonie,1,33.94,33.94,Ile-de-France
+CMD-1602,2025-12-22,Bouilloire,Maison,2,40.88,81.76,Hauts-de-France
+CMD-1603,2025-12-23,Gourde isotherme,Sport,2,22.26,44.52,Ile-de-France
+CMD-1604,2025-12-23,Tapis de yoga,Sport,2,33.8,67.6,Hauts-de-France
+CMD-1605,2025-12-23,Coque de protection,Telephonie,2,21.1,42.2,Auvergne-Rhone-Alpes
+CMD-1606,2025-12-23,Souris sans fil,Informatique,1,32.35,32.35,Hauts-de-France
+CMD-1607,2025-12-23,Coque de protection,Telephonie,3,19.83,59.49,Ile-de-France
+CMD-1608,2025-12-24,Gourde isotherme,Sport,3,23.35,70.05,Nouvelle-Aquitaine
+CMD-1609,2025-12-25,Souris sans fil,Informatique,1,30.12,30.12,Auvergne-Rhone-Alpes
+CMD-1610,2025-12-25,Ordinateur portable,Informatique,1,894.32,894.32,Nouvelle-Aquitaine
+CMD-1611,2025-12-25,Bouilloire,Maison,3,39.99,119.97,Hauts-de-France
+CMD-1612,2025-12-25,Tapis de yoga,Sport,2,34.5,69.0,Auvergne-Rhone-Alpes
+CMD-1613,2025-12-26,Tapis de yoga,Sport,4,37.3,149.2,Occitanie
+CMD-1614,2025-12-26,Smartphone,Telephonie,4,641.83,2567.32,Occitanie
+CMD-1615,2025-12-26,Ecran 27 pouces,Informatique,3,227.8,683.4,Hauts-de-France
+CMD-1616,2025-12-26,Clavier mecanique,Informatique,2,74.18,148.36,Hauts-de-France
+CMD-1617,2025-12-26,Lampe LED,Maison,4,25.72,102.88,Ile-de-France
+CMD-1618,2025-12-27,Halteres 10kg,Sport,4,57.55,230.2,Nouvelle-Aquitaine
+CMD-1619,2025-12-27,Cafetiere,Maison,2,57.51,115.02,Nouvelle-Aquitaine
+CMD-1620,2025-12-28,Smartphone,Telephonie,2,585.04,1170.08,Auvergne-Rhone-Alpes
+CMD-1621,2025-12-28,Clavier mecanique,Informatique,1,75.7,75.7,Occitanie
+CMD-1622,2025-12-28,Chargeur rapide,Telephonie,3,37.0,111.0,Nouvelle-Aquitaine
+CMD-1623,2025-12-28,Tapis de yoga,Sport,1,34.35,34.35,Hauts-de-France
+CMD-1624,2025-12-29,Halteres 10kg,Sport,4,56.45,225.8,Occitanie
+CMD-1625,2025-12-29,Aspirateur robot,Maison,3,293.26,879.78,Ile-de-France
+CMD-1626,2025-12-29,Cafetiere,Maison,4,57.39,229.56,Nouvelle-Aquitaine
+CMD-1627,2025-12-29,Coque de protection,Telephonie,2,20.76,41.52,Occitanie
+CMD-1628,2025-12-29,Tapis de yoga,Sport,1,35.41,35.41,Auvergne-Rhone-Alpes
+CMD-1629,2025-12-30,Clavier mecanique,Informatique,3,77.18,231.54,Occitanie
+CMD-1630,2025-12-30,Bouilloire,Maison,4,42.43,169.72,Hauts-de-France
+CMD-1631,2025-12-31,Ecouteurs Bluetooth,Telephonie,3,93.42,280.26,Nouvelle-Aquitaine
+CMD-1632,2025-12-31,Tapis de yoga,Sport,1,35.58,35.58,Occitanie
+CMD-1633,2025-12-31,Lampe LED,Maison,1,25.32,25.32,Occitanie
+CMD-1634,2026-01-01,Lampe LED,Maison,3,25.88,77.64,Occitanie
+CMD-1635,2026-01-01,Coque de protection,Telephonie,2,21.34,42.68,Nouvelle-Aquitaine
+CMD-1636,2026-01-01,Montre connectee,Sport,2,156.57,313.14,Hauts-de-France
+CMD-1637,2026-01-02,Bouilloire,Maison,4,40.02,160.08,Ile-de-France
+CMD-1638,2026-01-02,Chargeur rapide,Telephonie,2,36.37,72.74,Hauts-de-France
+CMD-1639,2026-01-02,Lampe LED,Maison,2,26.48,52.96,Nouvelle-Aquitaine
+CMD-1640,2026-01-03,Cafetiere,Maison,4,58.0,232.0,Occitanie
+CMD-1641,2026-01-03,Chargeur rapide,Telephonie,1,34.26,34.26,Auvergne-Rhone-Alpes
+CMD-1642,2026-01-04,Montre connectee,Sport,3,147.58,442.74,Occitanie
+CMD-1643,2026-01-04,Tapis de yoga,Sport,4,33.49,133.96,Nouvelle-Aquitaine
+CMD-1644,2026-01-04,Souris sans fil,Informatique,2,30.45,60.9,Hauts-de-France
+CMD-1645,2026-01-05,Bouilloire,Maison,1,42.53,42.53,Auvergne-Rhone-Alpes
+CMD-1646,2026-01-05,Coque de protection,Telephonie,3,20.06,60.18,Nouvelle-Aquitaine
+CMD-1647,2026-01-05,Halteres 10kg,Sport,3,58.42,175.26,Auvergne-Rhone-Alpes
+CMD-1648,2026-01-05,Souris sans fil,Informatique,3,30.96,92.88,Auvergne-Rhone-Alpes
+CMD-1649,2026-01-05,Cafetiere,Maison,1,60.53,60.53,Auvergne-Rhone-Alpes
+CMD-1650,2026-01-06,Ecouteurs Bluetooth,Telephonie,1,87.01,87.01,Hauts-de-France
+CMD-1651,2026-01-06,Gourde isotherme,Sport,4,23.66,94.64,Hauts-de-France
+CMD-1652,2026-01-07,Clavier mecanique,Informatique,3,80.51,241.53,Occitanie
+CMD-1653,2026-01-08,Smartphone,Telephonie,1,618.88,618.88,Auvergne-Rhone-Alpes
+CMD-1654,2026-01-08,Chargeur rapide,Telephonie,3,33.84,101.52,Hauts-de-France
+CMD-1655,2026-01-08,Aspirateur robot,Maison,1,295.99,295.99,Occitanie
+CMD-1656,2026-01-08,Bouilloire,Maison,3,40.26,120.78,Auvergne-Rhone-Alpes
+CMD-1657,2026-01-08,Bouilloire,Maison,3,41.9,125.7,Auvergne-Rhone-Alpes
+CMD-1658,2026-01-09,Clavier mecanique,Informatique,2,78.34,156.68,Auvergne-Rhone-Alpes
+CMD-1659,2026-01-09,Smartphone,Telephonie,2,579.61,1159.22,Ile-de-France
+CMD-1660,2026-01-09,Montre connectee,Sport,1,154.08,154.08,Ile-de-France
+CMD-1661,2026-01-09,Ordinateur portable,Informatique,1,883.72,883.72,Hauts-de-France
+CMD-1662,2026-01-10,Tapis de yoga,Sport,3,35.41,106.23,Auvergne-Rhone-Alpes
+CMD-1663,2026-01-10,Smartphone,Telephonie,3,602.83,1808.49,Ile-de-France
+CMD-1664,2026-01-10,Aspirateur robot,Maison,4,296.24,1184.96,Ile-de-France
+CMD-1665,2026-01-10,Ecran 27 pouces,Informatique,1,241.96,241.96,Hauts-de-France
+CMD-1666,2026-01-11,Chargeur rapide,Telephonie,2,34.88,69.76,Hauts-de-France
+CMD-1667,2026-01-11,Aspirateur robot,Maison,1,285.95,285.95,Auvergne-Rhone-Alpes
+CMD-1668,2026-01-12,Aspirateur robot,Maison,1,266.46,266.46,Ile-de-France
+CMD-1669,2026-01-12,Souris sans fil,Informatique,2,32.2,64.4,Nouvelle-Aquitaine
+CMD-1670,2026-01-12,Ordinateur portable,Informatique,3,878.7,2636.1,Hauts-de-France
+CMD-1671,2026-01-12,Lampe LED,Maison,4,23.91,95.64,Auvergne-Rhone-Alpes
+CMD-1672,2026-01-13,Lampe LED,Maison,3,25.13,75.39,Ile-de-France
+CMD-1673,2026-01-14,Ordinateur portable,Informatique,2,880.8,1761.6,Auvergne-Rhone-Alpes
+CMD-1674,2026-01-15,Bouilloire,Maison,3,42.57,127.71,Ile-de-France
+CMD-1675,2026-01-15,Lampe LED,Maison,2,24.12,48.24,Hauts-de-France
+CMD-1676,2026-01-15,Montre connectee,Sport,4,155.95,623.8,Hauts-de-France
+CMD-1677,2026-01-16,Smartphone,Telephonie,2,624.3,1248.6,Ile-de-France
+CMD-1678,2026-01-16,Smartphone,Telephonie,4,641.08,2564.32,Hauts-de-France
+CMD-1679,2026-01-16,Halteres 10kg,Sport,4,57.82,231.28,Nouvelle-Aquitaine
+CMD-1680,2026-01-16,Clavier mecanique,Informatique,4,80.22,320.88,Ile-de-France
+CMD-1681,2026-01-17,Tapis de yoga,Sport,1,34.44,34.44,Occitanie
+CMD-1682,2026-01-17,Clavier mecanique,Informatique,3,76.31,228.93,Nouvelle-Aquitaine
+CMD-1683,2026-01-17,Souris sans fil,Informatique,2,30.38,60.76,Hauts-de-France
+CMD-1684,2026-01-17,Smartphone,Telephonie,1,620.19,620.19,Auvergne-Rhone-Alpes
+CMD-1685,2026-01-18,Gourde isotherme,Sport,2,21.11,42.22,Hauts-de-France
+CMD-1686,2026-01-18,Aspirateur robot,Maison,3,301.31,903.93,Ile-de-France
+CMD-1687,2026-01-18,Ecouteurs Bluetooth,Telephonie,4,95.06,380.24,Ile-de-France
+CMD-1688,2026-01-18,Gourde isotherme,Sport,4,21.15,84.6,Hauts-de-France
+CMD-1689,2026-01-18,Montre connectee,Sport,1,161.62,161.62,Ile-de-France
+CMD-1690,2026-01-19,Gourde isotherme,Sport,1,22.49,22.49,Ile-de-France
+CMD-1691,2026-01-20,Aspirateur robot,Maison,4,300.59,1202.36,Occitanie
+CMD-1692,2026-01-21,Ecouteurs Bluetooth,Telephonie,3,92.05,276.15,Nouvelle-Aquitaine
+CMD-1693,2026-01-22,Montre connectee,Sport,4,144.72,578.88,Auvergne-Rhone-Alpes
+CMD-1694,2026-01-22,Ecran 27 pouces,Informatique,3,243.31,729.93,Occitanie
+CMD-1695,2026-01-22,Cafetiere,Maison,1,64.0,64.0,Hauts-de-France
+CMD-1696,2026-01-22,Ecouteurs Bluetooth,Telephonie,1,88.48,88.48,Auvergne-Rhone-Alpes
+CMD-1697,2026-01-22,Smartphone,Telephonie,4,586.82,2347.28,Auvergne-Rhone-Alpes
+CMD-1698,2026-01-23,Souris sans fil,Informatique,1,32.11,32.11,Nouvelle-Aquitaine
+CMD-1699,2026-01-23,Souris sans fil,Informatique,4,31.07,124.28,Nouvelle-Aquitaine
+CMD-1700,2026-01-23,Ecouteurs Bluetooth,Telephonie,1,91.71,91.71,Ile-de-France
+CMD-1701,2026-01-24,Gourde isotherme,Sport,2,22.88,45.76,Auvergne-Rhone-Alpes
+CMD-1702,2026-01-24,Smartphone,Telephonie,4,621.29,2485.16,Nouvelle-Aquitaine
+CMD-1703,2026-01-24,Bouilloire,Maison,4,43.09,172.36,Auvergne-Rhone-Alpes
+CMD-1704,2026-01-24,Bouilloire,Maison,3,43.05,129.15,Hauts-de-France
+CMD-1705,2026-01-24,Coque de protection,Telephonie,4,20.57,82.28,Nouvelle-Aquitaine
+CMD-1706,2026-01-25,Aspirateur robot,Maison,2,273.63,547.26,Occitanie
+CMD-1707,2026-01-25,Aspirateur robot,Maison,2,284.34,568.68,Occitanie
+CMD-1708,2026-01-25,Ecran 27 pouces,Informatique,4,235.93,943.72,Hauts-de-France
+CMD-1709,2026-01-26,Bouilloire,Maison,1,40.72,40.72,Ile-de-France
+CMD-1710,2026-01-26,Halteres 10kg,Sport,1,57.04,57.04,Auvergne-Rhone-Alpes
+CMD-1711,2026-01-26,Aspirateur robot,Maison,3,290.88,872.64,Auvergne-Rhone-Alpes
+CMD-1712,2026-01-26,Ecran 27 pouces,Informatique,2,241.03,482.06,Ile-de-France
+CMD-1713,2026-01-26,Bouilloire,Maison,1,41.2,41.2,Nouvelle-Aquitaine
+CMD-1714,2026-01-27,Halteres 10kg,Sport,3,57.2,171.6,Ile-de-France
+CMD-1715,2026-01-27,Gourde isotherme,Sport,4,23.64,94.56,Occitanie
+CMD-1716,2026-01-28,Ordinateur portable,Informatique,3,829.94,2489.82,Hauts-de-France
+CMD-1717,2026-01-28,Chargeur rapide,Telephonie,2,36.78,73.56,Auvergne-Rhone-Alpes
+CMD-1718,2026-01-28,Bouilloire,Maison,2,43.11,86.22,Ile-de-France
+CMD-1719,2026-01-28,Coque de protection,Telephonie,1,19.98,19.98,Hauts-de-France
+CMD-1720,2026-01-28,Lampe LED,Maison,2,24.27,48.54,Occitanie
+CMD-1721,2026-01-29,Bouilloire,Maison,2,38.21,76.42,Occitanie
+CMD-1722,2026-01-30,Ecran 27 pouces,Informatique,4,242.12,968.48,Nouvelle-Aquitaine
+CMD-1723,2026-01-30,Cafetiere,Maison,3,61.1,183.3,Auvergne-Rhone-Alpes
+CMD-1724,2026-01-30,Clavier mecanique,Informatique,4,76.55,306.2,Hauts-de-France
+CMD-1725,2026-01-30,Ecran 27 pouces,Informatique,2,244.91,489.82,Occitanie
+CMD-1726,2026-01-30,Lampe LED,Maison,3,24.46,73.38,Nouvelle-Aquitaine
+CMD-1727,2026-01-31,Tapis de yoga,Sport,1,36.29,36.29,Hauts-de-France
+CMD-1728,2026-01-31,Coque de protection,Telephonie,1,20.77,20.77,Occitanie
+CMD-1729,2026-01-31,Tapis de yoga,Sport,4,34.42,137.68,Occitanie
+CMD-1730,2026-01-31,Ecran 27 pouces,Informatique,4,233.06,932.24,Occitanie
+CMD-1731,2026-01-31,Chargeur rapide,Telephonie,1,37.56,37.56,Auvergne-Rhone-Alpes
+CMD-1732,2026-02-01,Ordinateur portable,Informatique,2,881.57,1763.14,Auvergne-Rhone-Alpes
+CMD-1733,2026-02-01,Tapis de yoga,Sport,2,35.7,71.4,Hauts-de-France
+CMD-1734,2026-02-01,Clavier mecanique,Informatique,1,75.73,75.73,Occitanie
+CMD-1735,2026-02-01,Ordinateur portable,Informatique,1,813.5,813.5,Occitanie
+CMD-1736,2026-02-01,Clavier mecanique,Informatique,3,75.22,225.66,Hauts-de-France
+CMD-1737,2026-02-02,Montre connectee,Sport,1,150.1,150.1,Ile-de-France
+CMD-1738,2026-02-02,Ordinateur portable,Informatique,1,884.95,884.95,Ile-de-France
+CMD-1739,2026-02-02,Cafetiere,Maison,3,63.14,189.42,Occitanie
+CMD-1740,2026-02-02,Ecran 27 pouces,Informatique,4,229.9,919.6,Ile-de-France
+CMD-1741,2026-02-03,Coque de protection,Telephonie,2,20.94,41.88,Nouvelle-Aquitaine
+CMD-1742,2026-02-03,Aspirateur robot,Maison,3,290.65,871.95,Occitanie
+CMD-1743,2026-02-03,Clavier mecanique,Informatique,1,71.66,71.66,Nouvelle-Aquitaine
+CMD-1744,2026-02-03,Tapis de yoga,Sport,3,34.21,102.63,Occitanie
+CMD-1745,2026-02-04,Halteres 10kg,Sport,2,53.57,107.14,Nouvelle-Aquitaine
+CMD-1746,2026-02-04,Aspirateur robot,Maison,1,272.6,272.6,Nouvelle-Aquitaine
+CMD-1747,2026-02-05,Tapis de yoga,Sport,3,36.31,108.93,Occitanie
+CMD-1748,2026-02-06,Ecouteurs Bluetooth,Telephonie,3,89.68,269.04,Auvergne-Rhone-Alpes
+CMD-1749,2026-02-07,Cafetiere,Maison,2,59.48,118.96,Hauts-de-France
+CMD-1750,2026-02-08,Aspirateur robot,Maison,3,295.4,886.2,Hauts-de-France
+CMD-1751,2026-02-08,Smartphone,Telephonie,3,589.2,1767.6,Auvergne-Rhone-Alpes
+CMD-1752,2026-02-08,Montre connectee,Sport,3,145.12,435.36,Occitanie
+CMD-1753,2026-02-09,Gourde isotherme,Sport,3,23.12,69.36,Hauts-de-France
+CMD-1754,2026-02-09,Clavier mecanique,Informatique,1,79.46,79.46,Auvergne-Rhone-Alpes
+CMD-1755,2026-02-09,Chargeur rapide,Telephonie,1,36.56,36.56,Ile-de-France
+CMD-1756,2026-02-09,Souris sans fil,Informatique,2,32.03,64.06,Nouvelle-Aquitaine
+CMD-1757,2026-02-10,Halteres 10kg,Sport,3,55.06,165.18,Nouvelle-Aquitaine
+CMD-1758,2026-02-10,Aspirateur robot,Maison,4,284.24,1136.96,Ile-de-France
+CMD-1759,2026-02-10,Montre connectee,Sport,1,155.42,155.42,Nouvelle-Aquitaine
+CMD-1760,2026-02-11,Ecouteurs Bluetooth,Telephonie,2,87.6,175.2,Nouvelle-Aquitaine
+CMD-1761,2026-02-11,Ecouteurs Bluetooth,Telephonie,3,85.97,257.91,Hauts-de-France
+CMD-1762,2026-02-12,Ecran 27 pouces,Informatique,3,225.5,676.5,Auvergne-Rhone-Alpes
+CMD-1763,2026-02-12,Bouilloire,Maison,4,42.77,171.08,Ile-de-France
+CMD-1764,2026-02-13,Cafetiere,Maison,3,63.51,190.53,Occitanie
+CMD-1765,2026-02-14,Ecouteurs Bluetooth,Telephonie,4,89.77,359.08,Ile-de-France
+CMD-1766,2026-02-14,Bouilloire,Maison,2,40.69,81.38,Occitanie
+CMD-1767,2026-02-14,Bouilloire,Maison,4,42.61,170.44,Ile-de-France
+CMD-1768,2026-02-14,Ecouteurs Bluetooth,Telephonie,2,88.19,176.38,Nouvelle-Aquitaine
+CMD-1769,2026-02-14,Aspirateur robot,Maison,2,272.8,545.6,Occitanie
+CMD-1770,2026-02-15,Clavier mecanique,Informatique,4,79.16,316.64,Ile-de-France
+CMD-1771,2026-02-15,Gourde isotherme,Sport,4,21.5,86.0,Auvergne-Rhone-Alpes
+CMD-1772,2026-02-15,Tapis de yoga,Sport,2,33.45,66.9,Nouvelle-Aquitaine
+CMD-1773,2026-02-15,Coque de protection,Telephonie,1,21.32,21.32,Auvergne-Rhone-Alpes
+CMD-1774,2026-02-15,Clavier mecanique,Informatique,3,80.24,240.72,Nouvelle-Aquitaine
+CMD-1775,2026-02-16,Ecran 27 pouces,Informatique,1,224.98,224.98,Nouvelle-Aquitaine
+CMD-1776,2026-02-16,Gourde isotherme,Sport,2,21.53,43.06,Hauts-de-France
+CMD-1777,2026-02-16,Coque de protection,Telephonie,3,19.44,58.32,Occitanie
+CMD-1778,2026-02-16,Tapis de yoga,Sport,2,34.97,69.94,Auvergne-Rhone-Alpes
+CMD-1779,2026-02-17,Clavier mecanique,Informatique,4,79.31,317.24,Nouvelle-Aquitaine
+CMD-1780,2026-02-18,Ecouteurs Bluetooth,Telephonie,1,95.77,95.77,Nouvelle-Aquitaine
+CMD-1781,2026-02-19,Ordinateur portable,Informatique,4,880.36,3521.44,Nouvelle-Aquitaine
+CMD-1782,2026-02-19,Souris sans fil,Informatique,4,29.94,119.76,Ile-de-France
+CMD-1783,2026-02-19,Halteres 10kg,Sport,4,57.9,231.6,Hauts-de-France
+CMD-1784,2026-02-19,Cafetiere,Maison,4,58.04,232.16,Hauts-de-France
+CMD-1785,2026-02-19,Smartphone,Telephonie,3,616.67,1850.01,Nouvelle-Aquitaine
+CMD-1786,2026-02-20,Aspirateur robot,Maison,1,291.81,291.81,Ile-de-France
+CMD-1787,2026-02-20,Ordinateur portable,Informatique,4,879.83,3519.32,Occitanie
+CMD-1788,2026-02-20,Montre connectee,Sport,1,145.52,145.52,Nouvelle-Aquitaine
+CMD-1789,2026-02-20,Lampe LED,Maison,4,25.59,102.36,Nouvelle-Aquitaine
+CMD-1790,2026-02-21,Halteres 10kg,Sport,4,56.2,224.8,Nouvelle-Aquitaine
+CMD-1791,2026-02-21,Halteres 10kg,Sport,3,56.25,168.75,Hauts-de-France
+CMD-1792,2026-02-21,Lampe LED,Maison,3,26.27,78.81,Hauts-de-France
+CMD-1793,2026-02-22,Clavier mecanique,Informatique,4,78.89,315.56,Auvergne-Rhone-Alpes
+CMD-1794,2026-02-22,Clavier mecanique,Informatique,4,78.91,315.64,Nouvelle-Aquitaine
+CMD-1795,2026-02-23,Clavier mecanique,Informatique,4,80.65,322.6,Ile-de-France
+CMD-1796,2026-02-23,Clavier mecanique,Informatique,4,80.28,321.12,Hauts-de-France
+CMD-1797,2026-02-23,Ordinateur portable,Informatique,3,832.01,2496.03,Ile-de-France
+CMD-1798,2026-02-23,Souris sans fil,Informatique,4,30.89,123.56,Nouvelle-Aquitaine
+CMD-1799,2026-02-23,Cafetiere,Maison,2,61.99,123.98,Hauts-de-France
+CMD-1800,2026-02-24,Chargeur rapide,Telephonie,2,33.4,66.8,Nouvelle-Aquitaine
+CMD-1801,2026-02-25,Coque de protection,Telephonie,1,19.94,19.94,Ile-de-France
+CMD-1802,2026-02-25,Smartphone,Telephonie,3,630.81,1892.43,Occitanie
+CMD-1803,2026-02-25,Gourde isotherme,Sport,2,22.38,44.76,Ile-de-France
+CMD-1804,2026-02-25,Ecran 27 pouces,Informatique,3,228.89,686.67,Occitanie
+CMD-1805,2026-02-25,Coque de protection,Telephonie,4,21.42,85.68,Nouvelle-Aquitaine
+CMD-1806,2026-02-26,Aspirateur robot,Maison,4,284.43,1137.72,Nouvelle-Aquitaine
+CMD-1807,2026-02-27,Lampe LED,Maison,1,26.36,26.36,Occitanie
+CMD-1808,2026-02-28,Bouilloire,Maison,4,40.93,163.72,Auvergne-Rhone-Alpes
+CMD-1809,2026-02-28,Bouilloire,Maison,4,42.66,170.64,Ile-de-France
+CMD-1810,2026-02-28,Tapis de yoga,Sport,3,33.56,100.68,Auvergne-Rhone-Alpes
+CMD-1811,2026-02-28,Chargeur rapide,Telephonie,4,37.6,150.4,Nouvelle-Aquitaine
+CMD-1812,2026-02-28,Ecran 27 pouces,Informatique,2,227.09,454.18,Hauts-de-France
+CMD-1813,2026-03-01,Clavier mecanique,Informatique,4,74.31,297.24,Auvergne-Rhone-Alpes
+CMD-1814,2026-03-01,Aspirateur robot,Maison,2,284.16,568.32,Auvergne-Rhone-Alpes
+CMD-1815,2026-03-01,Coque de protection,Telephonie,3,19.54,58.62,Auvergne-Rhone-Alpes
+CMD-1816,2026-03-02,Aspirateur robot,Maison,1,270.36,270.36,Ile-de-France
+CMD-1817,2026-03-02,Tapis de yoga,Sport,1,37.11,37.11,Occitanie
+CMD-1818,2026-03-03,Bouilloire,Maison,3,40.55,121.65,Nouvelle-Aquitaine
+CMD-1819,2026-03-03,Bouilloire,Maison,2,41.9,83.8,Auvergne-Rhone-Alpes
+CMD-1820,2026-03-03,Souris sans fil,Informatique,4,32.16,128.64,Ile-de-France
+CMD-1821,2026-03-03,Bouilloire,Maison,2,40.38,80.76,Ile-de-France
+CMD-1822,2026-03-03,Montre connectee,Sport,1,142.73,142.73,Auvergne-Rhone-Alpes
+CMD-1823,2026-03-04,Ecran 27 pouces,Informatique,3,236.82,710.46,Occitanie
+CMD-1824,2026-03-04,Chargeur rapide,Telephonie,2,34.48,68.96,Nouvelle-Aquitaine
+CMD-1825,2026-03-04,Lampe LED,Maison,2,25.37,50.74,Auvergne-Rhone-Alpes
+CMD-1826,2026-03-04,Montre connectee,Sport,3,159.16,477.48,Occitanie
+CMD-1827,2026-03-05,Coque de protection,Telephonie,2,21.12,42.24,Occitanie
+CMD-1828,2026-03-05,Ecouteurs Bluetooth,Telephonie,4,87.79,351.16,Auvergne-Rhone-Alpes
+CMD-1829,2026-03-05,Tapis de yoga,Sport,2,35.17,70.34,Auvergne-Rhone-Alpes
+CMD-1830,2026-03-05,Bouilloire,Maison,3,39.31,117.93,Nouvelle-Aquitaine
+CMD-1831,2026-03-06,Tapis de yoga,Sport,2,33.52,67.04,Occitanie
+CMD-1832,2026-03-07,Souris sans fil,Informatique,3,29.51,88.53,Occitanie
+CMD-1833,2026-03-07,Lampe LED,Maison,1,25.09,25.09,Occitanie
+CMD-1834,2026-03-07,Coque de protection,Telephonie,3,19.92,59.76,Nouvelle-Aquitaine
+CMD-1835,2026-03-07,Gourde isotherme,Sport,1,21.99,21.99,Occitanie
+CMD-1836,2026-03-08,Coque de protection,Telephonie,3,20.1,60.3,Nouvelle-Aquitaine
+CMD-1837,2026-03-08,Tapis de yoga,Sport,1,33.99,33.99,Auvergne-Rhone-Alpes
+CMD-1838,2026-03-08,Lampe LED,Maison,3,26.06,78.18,Nouvelle-Aquitaine
+CMD-1839,2026-03-08,Montre connectee,Sport,4,157.73,630.92,Occitanie
+CMD-1840,2026-03-09,Gourde isotherme,Sport,2,21.43,42.86,Ile-de-France
+CMD-1841,2026-03-09,Coque de protection,Telephonie,3,21.45,64.35,Ile-de-France
+CMD-1842,2026-03-09,Coque de protection,Telephonie,4,19.27,77.08,Ile-de-France
+CMD-1843,2026-03-09,Tapis de yoga,Sport,1,36.76,36.76,Nouvelle-Aquitaine
+CMD-1844,2026-03-09,Ordinateur portable,Informatique,3,875.8,2627.4,Ile-de-France
+CMD-1845,2026-03-10,Aspirateur robot,Maison,2,292.85,585.7,Hauts-de-France
+CMD-1846,2026-03-10,Coque de protection,Telephonie,2,19.07,38.14,Occitanie
+CMD-1847,2026-03-10,Bouilloire,Maison,4,43.07,172.28,Nouvelle-Aquitaine
+CMD-1848,2026-03-10,Bouilloire,Maison,2,43.04,86.08,Nouvelle-Aquitaine
+CMD-1849,2026-03-11,Gourde isotherme,Sport,3,23.5,70.5,Hauts-de-France
+CMD-1850,2026-03-11,Smartphone,Telephonie,4,594.01,2376.04,Hauts-de-France
+CMD-1851,2026-03-12,Chargeur rapide,Telephonie,1,33.25,33.25,Auvergne-Rhone-Alpes
+CMD-1852,2026-03-12,Lampe LED,Maison,4,25.49,101.96,Hauts-de-France
+CMD-1853,2026-03-12,Montre connectee,Sport,1,157.43,157.43,Occitanie
+CMD-1854,2026-03-13,Smartphone,Telephonie,3,584.71,1754.13,Nouvelle-Aquitaine
+CMD-1855,2026-03-13,Gourde isotherme,Sport,2,21.37,42.74,Hauts-de-France
+CMD-1856,2026-03-13,Halteres 10kg,Sport,3,52.82,158.46,Auvergne-Rhone-Alpes
+CMD-1857,2026-03-13,Lampe LED,Maison,3,25.09,75.27,Ile-de-France
+CMD-1858,2026-03-13,Coque de protection,Telephonie,3,19.29,57.87,Hauts-de-France
+CMD-1859,2026-03-14,Montre connectee,Sport,4,146.16,584.64,Ile-de-France
+CMD-1860,2026-03-14,Smartphone,Telephonie,1,584.5,584.5,Ile-de-France
+CMD-1861,2026-03-14,Lampe LED,Maison,2,26.07,52.14,Ile-de-France
+CMD-1862,2026-03-14,Smartphone,Telephonie,2,571.15,1142.3,Auvergne-Rhone-Alpes
+CMD-1863,2026-03-14,Bouilloire,Maison,3,42.09,126.27,Hauts-de-France
+CMD-1864,2026-03-15,Tapis de yoga,Sport,3,33.62,100.86,Auvergne-Rhone-Alpes
+CMD-1865,2026-03-15,Ecran 27 pouces,Informatique,4,220.63,882.52,Hauts-de-France
+CMD-1866,2026-03-15,Coque de protection,Telephonie,3,21.12,63.36,Ile-de-France
+CMD-1867,2026-03-16,Ecouteurs Bluetooth,Telephonie,4,88.39,353.56,Ile-de-France
+CMD-1868,2026-03-17,Tapis de yoga,Sport,2,35.4,70.8,Occitanie
+CMD-1869,2026-03-17,Aspirateur robot,Maison,1,293.11,293.11,Nouvelle-Aquitaine
+CMD-1870,2026-03-18,Ecran 27 pouces,Informatique,4,237.59,950.36,Auvergne-Rhone-Alpes
+CMD-1871,2026-03-18,Cafetiere,Maison,2,64.59,129.18,Auvergne-Rhone-Alpes
+CMD-1872,2026-03-18,Montre connectee,Sport,1,145.76,145.76,Occitanie
+CMD-1873,2026-03-18,Souris sans fil,Informatique,2,28.53,57.06,Ile-de-France
+CMD-1874,2026-03-18,Halteres 10kg,Sport,3,57.76,173.28,Auvergne-Rhone-Alpes
+CMD-1875,2026-03-19,Tapis de yoga,Sport,3,37.49,112.47,Ile-de-France
+CMD-1876,2026-03-19,Ecran 27 pouces,Informatique,2,239.47,478.94,Ile-de-France
+CMD-1877,2026-03-20,Halteres 10kg,Sport,3,59.27,177.81,Occitanie
+CMD-1878,2026-03-20,Halteres 10kg,Sport,1,57.18,57.18,Occitanie
+CMD-1879,2026-03-21,Cafetiere,Maison,4,62.51,250.04,Nouvelle-Aquitaine
+CMD-1880,2026-03-21,Bouilloire,Maison,2,40.95,81.9,Nouvelle-Aquitaine
+CMD-1881,2026-03-22,Bouilloire,Maison,3,42.51,127.53,Nouvelle-Aquitaine
+CMD-1882,2026-03-22,Smartphone,Telephonie,2,605.05,1210.1,Occitanie
+CMD-1883,2026-03-22,Bouilloire,Maison,1,42.03,42.03,Nouvelle-Aquitaine
+CMD-1884,2026-03-23,Smartphone,Telephonie,3,630.53,1891.59,Auvergne-Rhone-Alpes
+CMD-1885,2026-03-23,Cafetiere,Maison,4,58.48,233.92,Hauts-de-France
+CMD-1886,2026-03-23,Chargeur rapide,Telephonie,3,35.11,105.33,Occitanie
+CMD-1887,2026-03-23,Ordinateur portable,Informatique,1,812.34,812.34,Auvergne-Rhone-Alpes
+CMD-1888,2026-03-24,Clavier mecanique,Informatique,1,75.98,75.98,Ile-de-France
+CMD-1889,2026-03-24,Souris sans fil,Informatique,4,30.55,122.2,Nouvelle-Aquitaine
+CMD-1890,2026-03-25,Ecran 27 pouces,Informatique,2,236.62,473.24,Ile-de-France
+CMD-1891,2026-03-25,Clavier mecanique,Informatique,4,80.3,321.2,Ile-de-France
+CMD-1892,2026-03-25,Tapis de yoga,Sport,3,35.79,107.37,Hauts-de-France
+CMD-1893,2026-03-26,Ecran 27 pouces,Informatique,1,240.46,240.46,Occitanie
+CMD-1894,2026-03-26,Clavier mecanique,Informatique,1,72.24,72.24,Auvergne-Rhone-Alpes
+CMD-1895,2026-03-26,Halteres 10kg,Sport,2,56.01,112.02,Auvergne-Rhone-Alpes
+CMD-1896,2026-03-27,Ecouteurs Bluetooth,Telephonie,1,94.47,94.47,Nouvelle-Aquitaine
+CMD-1897,2026-03-27,Bouilloire,Maison,4,42.59,170.36,Auvergne-Rhone-Alpes
+CMD-1898,2026-03-27,Ecouteurs Bluetooth,Telephonie,3,93.19,279.57,Nouvelle-Aquitaine
+CMD-1899,2026-03-27,Montre connectee,Sport,3,153.23,459.69,Occitanie
+CMD-1900,2026-03-27,Bouilloire,Maison,4,42.3,169.2,Occitanie
+CMD-1901,2026-03-28,Coque de protection,Telephonie,4,20.99,83.96,Occitanie
+CMD-1902,2026-03-28,Bouilloire,Maison,4,42.99,171.96,Ile-de-France
+CMD-1903,2026-03-28,Ecran 27 pouces,Informatique,1,233.98,233.98,Occitanie
+CMD-1904,2026-03-28,Ecran 27 pouces,Informatique,2,224.92,449.84,Occitanie
+CMD-1905,2026-03-28,Ecran 27 pouces,Informatique,2,221.32,442.64,Hauts-de-France
+CMD-1906,2026-03-29,Coque de protection,Telephonie,3,19.95,59.85,Nouvelle-Aquitaine
+CMD-1907,2026-03-29,Coque de protection,Telephonie,3,21.11,63.33,Ile-de-France
+CMD-1908,2026-03-29,Halteres 10kg,Sport,1,57.42,57.42,Hauts-de-France
+CMD-1909,2026-03-30,Tapis de yoga,Sport,3,33.42,100.26,Nouvelle-Aquitaine
+CMD-1910,2026-03-30,Tapis de yoga,Sport,1,37.44,37.44,Occitanie
+CMD-1911,2026-03-31,Gourde isotherme,Sport,1,23.39,23.39,Auvergne-Rhone-Alpes
+CMD-1912,2026-03-31,Souris sans fil,Informatique,1,29.69,29.69,Ile-de-France
+CMD-1913,2026-03-31,Aspirateur robot,Maison,3,284.29,852.87,Auvergne-Rhone-Alpes
+CMD-1914,2026-04-01,Souris sans fil,Informatique,4,31.44,125.76,Nouvelle-Aquitaine
+CMD-1915,2026-04-01,Clavier mecanique,Informatique,4,74.08,296.32,Hauts-de-France
+CMD-1916,2026-04-02,Chargeur rapide,Telephonie,1,35.42,35.42,Ile-de-France
+CMD-1917,2026-04-02,Montre connectee,Sport,1,150.27,150.27,Hauts-de-France
+CMD-1918,2026-04-03,Ecouteurs Bluetooth,Telephonie,2,91.21,182.42,Nouvelle-Aquitaine
+CMD-1919,2026-04-03,Coque de protection,Telephonie,2,19.19,38.38,Hauts-de-France
+CMD-1920,2026-04-04,Ordinateur portable,Informatique,4,854.3,3417.2,Occitanie
+CMD-1921,2026-04-04,Chargeur rapide,Telephonie,3,35.95,107.85,Ile-de-France
+CMD-1922,2026-04-04,Aspirateur robot,Maison,3,288.43,865.29,Hauts-de-France
+CMD-1923,2026-04-05,Ecouteurs Bluetooth,Telephonie,1,96.31,96.31,Auvergne-Rhone-Alpes
+CMD-1924,2026-04-05,Chargeur rapide,Telephonie,2,36.7,73.4,Ile-de-France
+CMD-1925,2026-04-05,Ordinateur portable,Informatique,2,912.36,1824.72,Auvergne-Rhone-Alpes
+CMD-1926,2026-04-05,Cafetiere,Maison,3,62.41,187.23,Ile-de-France
+CMD-1927,2026-04-05,Bouilloire,Maison,4,38.12,152.48,Auvergne-Rhone-Alpes
+CMD-1928,2026-04-06,Coque de protection,Telephonie,3,20.43,61.29,Nouvelle-Aquitaine
+CMD-1929,2026-04-06,Smartphone,Telephonie,4,615.47,2461.88,Nouvelle-Aquitaine
+CMD-1930,2026-04-06,Ecran 27 pouces,Informatique,2,220.3,440.6,Auvergne-Rhone-Alpes
+CMD-1931,2026-04-06,Cafetiere,Maison,4,62.11,248.44,Ile-de-France
+CMD-1932,2026-04-06,Souris sans fil,Informatique,3,31.09,93.27,Occitanie
+CMD-1933,2026-04-07,Ecran 27 pouces,Informatique,4,225.41,901.64,Hauts-de-France
+CMD-1934,2026-04-08,Ecran 27 pouces,Informatique,4,244.42,977.68,Nouvelle-Aquitaine
+CMD-1935,2026-04-08,Clavier mecanique,Informatique,2,76.13,152.26,Hauts-de-France
+CMD-1936,2026-04-08,Ordinateur portable,Informatique,2,909.41,1818.82,Occitanie
+CMD-1937,2026-04-08,Bouilloire,Maison,4,41.87,167.48,Ile-de-France
+CMD-1938,2026-04-08,Lampe LED,Maison,3,25.78,77.34,Auvergne-Rhone-Alpes
+CMD-1939,2026-04-09,Cafetiere,Maison,3,63.85,191.55,Ile-de-France
+CMD-1940,2026-04-09,Aspirateur robot,Maison,2,278.44,556.88,Hauts-de-France
+CMD-1941,2026-04-09,Smartphone,Telephonie,4,610.62,2442.48,Nouvelle-Aquitaine
+CMD-1942,2026-04-09,Ecouteurs Bluetooth,Telephonie,2,92.2,184.4,Hauts-de-France
+CMD-1943,2026-04-09,Lampe LED,Maison,4,25.51,102.04,Auvergne-Rhone-Alpes
+CMD-1944,2026-04-10,Coque de protection,Telephonie,3,20.79,62.37,Nouvelle-Aquitaine
+CMD-1945,2026-04-10,Ecouteurs Bluetooth,Telephonie,2,93.18,186.36,Nouvelle-Aquitaine
+CMD-1946,2026-04-11,Cafetiere,Maison,1,58.44,58.44,Auvergne-Rhone-Alpes
+CMD-1947,2026-04-11,Ecran 27 pouces,Informatique,4,247.24,988.96,Occitanie
+CMD-1948,2026-04-12,Aspirateur robot,Maison,2,269.89,539.78,Auvergne-Rhone-Alpes
+CMD-1949,2026-04-12,Ecran 27 pouces,Informatique,2,236.33,472.66,Auvergne-Rhone-Alpes
+CMD-1950,2026-04-12,Ecran 27 pouces,Informatique,1,239.08,239.08,Hauts-de-France
+CMD-1951,2026-04-12,Ecouteurs Bluetooth,Telephonie,3,87.65,262.95,Hauts-de-France
+CMD-1952,2026-04-13,Halteres 10kg,Sport,2,53.63,107.26,Ile-de-France
+CMD-1953,2026-04-13,Tapis de yoga,Sport,3,37.57,112.71,Auvergne-Rhone-Alpes
+CMD-1954,2026-04-13,Coque de protection,Telephonie,1,19.46,19.46,Hauts-de-France
+CMD-1955,2026-04-13,Montre connectee,Sport,4,159.81,639.24,Hauts-de-France
+CMD-1956,2026-04-14,Souris sans fil,Informatique,3,30.04,90.12,Nouvelle-Aquitaine
+CMD-1957,2026-04-14,Ordinateur portable,Informatique,4,857.99,3431.96,Ile-de-France
+CMD-1958,2026-04-14,Ecouteurs Bluetooth,Telephonie,1,92.03,92.03,Nouvelle-Aquitaine
+CMD-1959,2026-04-14,Clavier mecanique,Informatique,3,75.54,226.62,Occitanie
+CMD-1960,2026-04-15,Halteres 10kg,Sport,4,54.36,217.44,Ile-de-France
+CMD-1961,2026-04-15,Ecouteurs Bluetooth,Telephonie,4,86.56,346.24,Nouvelle-Aquitaine
+CMD-1962,2026-04-15,Clavier mecanique,Informatique,2,75.08,150.16,Occitanie
+CMD-1963,2026-04-16,Clavier mecanique,Informatique,4,77.01,308.04,Auvergne-Rhone-Alpes
+CMD-1964,2026-04-16,Tapis de yoga,Sport,3,34.72,104.16,Auvergne-Rhone-Alpes
+CMD-1965,2026-04-16,Ordinateur portable,Informatique,1,885.54,885.54,Occitanie
+CMD-1966,2026-04-16,Souris sans fil,Informatique,2,29.98,59.96,Hauts-de-France
+CMD-1967,2026-04-17,Chargeur rapide,Telephonie,2,33.99,67.98,Auvergne-Rhone-Alpes
+CMD-1968,2026-04-18,Souris sans fil,Informatique,3,29.71,89.13,Hauts-de-France
+CMD-1969,2026-04-18,Aspirateur robot,Maison,1,298.71,298.71,Auvergne-Rhone-Alpes
+CMD-1970,2026-04-19,Cafetiere,Maison,4,60.88,243.52,Hauts-de-France
+CMD-1971,2026-04-20,Souris sans fil,Informatique,2,29.35,58.7,Hauts-de-France
+CMD-1972,2026-04-20,Gourde isotherme,Sport,4,21.13,84.52,Nouvelle-Aquitaine
+CMD-1973,2026-04-20,Clavier mecanique,Informatique,3,77.29,231.87,Nouvelle-Aquitaine
+CMD-1974,2026-04-20,Smartphone,Telephonie,2,581.56,1163.12,Occitanie
+CMD-1975,2026-04-20,Clavier mecanique,Informatique,1,77.75,77.75,Nouvelle-Aquitaine
+CMD-1976,2026-04-21,Cafetiere,Maison,1,57.85,57.85,Auvergne-Rhone-Alpes
+CMD-1977,2026-04-21,Chargeur rapide,Telephonie,2,37.65,75.3,Nouvelle-Aquitaine
+CMD-1978,2026-04-21,Cafetiere,Maison,1,62.99,62.99,Occitanie
+CMD-1979,2026-04-22,Tapis de yoga,Sport,4,37.09,148.36,Ile-de-France
+CMD-1980,2026-04-22,Bouilloire,Maison,2,38.63,77.26,Occitanie
+CMD-1981,2026-04-22,Bouilloire,Maison,2,41.62,83.24,Nouvelle-Aquitaine
+CMD-1982,2026-04-23,Ordinateur portable,Informatique,4,887.51,3550.04,Nouvelle-Aquitaine
+CMD-1983,2026-04-24,Montre connectee,Sport,3,152.75,458.25,Nouvelle-Aquitaine
+CMD-1984,2026-04-24,Aspirateur robot,Maison,4,284.92,1139.68,Hauts-de-France
+CMD-1985,2026-04-24,Halteres 10kg,Sport,2,57.32,114.64,Auvergne-Rhone-Alpes
+CMD-1986,2026-04-25,Ordinateur portable,Informatique,4,876.61,3506.44,Ile-de-France
+CMD-1987,2026-04-26,Gourde isotherme,Sport,1,21.85,21.85,Nouvelle-Aquitaine
+CMD-1988,2026-04-26,Smartphone,Telephonie,2,623.82,1247.64,Occitanie
+CMD-1989,2026-04-27,Lampe LED,Maison,3,26.24,78.72,Ile-de-France
+CMD-1990,2026-04-28,Bouilloire,Maison,1,42.33,42.33,Auvergne-Rhone-Alpes
+CMD-1991,2026-04-28,Lampe LED,Maison,4,26.73,106.92,Ile-de-France
+CMD-1992,2026-04-28,Ecouteurs Bluetooth,Telephonie,2,92.84,185.68,Nouvelle-Aquitaine
+CMD-1993,2026-04-29,Gourde isotherme,Sport,1,23.29,23.29,Occitanie
+CMD-1994,2026-04-29,Cafetiere,Maison,2,61.5,123.0,Occitanie
+CMD-1995,2026-04-29,Cafetiere,Maison,2,59.19,118.38,Ile-de-France
+CMD-1996,2026-04-30,Halteres 10kg,Sport,4,53.59,214.36,Ile-de-France
+CMD-1997,2026-04-30,Lampe LED,Maison,1,24.63,24.63,Ile-de-France
+CMD-1998,2026-04-30,Halteres 10kg,Sport,3,55.48,166.44,Occitanie
+CMD-1999,2026-05-01,Aspirateur robot,Maison,1,279.62,279.62,Ile-de-France
+CMD-2000,2026-05-01,Smartphone,Telephonie,4,609.47,2437.88,Hauts-de-France
+CMD-2001,2026-05-02,Coque de protection,Telephonie,3,21.4,64.2,Nouvelle-Aquitaine
+CMD-2002,2026-05-02,Lampe LED,Maison,2,26.25,52.5,Ile-de-France
+CMD-2003,2026-05-02,Coque de protection,Telephonie,1,20.19,20.19,Nouvelle-Aquitaine
+CMD-2004,2026-05-02,Ordinateur portable,Informatique,3,910.52,2731.56,Nouvelle-Aquitaine
+CMD-2005,2026-05-02,Ecran 27 pouces,Informatique,4,245.09,980.36,Ile-de-France
+CMD-2006,2026-05-03,Cafetiere,Maison,3,61.98,185.94,Auvergne-Rhone-Alpes
+CMD-2007,2026-05-03,Aspirateur robot,Maison,2,276.43,552.86,Nouvelle-Aquitaine
+CMD-2008,2026-05-03,Bouilloire,Maison,1,39.42,39.42,Auvergne-Rhone-Alpes
+CMD-2009,2026-05-03,Cafetiere,Maison,1,64.47,64.47,Nouvelle-Aquitaine
+CMD-2010,2026-05-03,Clavier mecanique,Informatique,3,76.61,229.83,Occitanie
+CMD-2011,2026-05-04,Aspirateur robot,Maison,2,268.59,537.18,Nouvelle-Aquitaine
+CMD-2012,2026-05-04,Bouilloire,Maison,1,38.68,38.68,Hauts-de-France
+CMD-2013,2026-05-05,Souris sans fil,Informatique,1,28.84,28.84,Hauts-de-France
+CMD-2014,2026-05-06,Montre connectee,Sport,3,148.98,446.94,Auvergne-Rhone-Alpes
+CMD-2015,2026-05-06,Souris sans fil,Informatique,2,28.86,57.72,Hauts-de-France
+CMD-2016,2026-05-07,Montre connectee,Sport,4,151.68,606.72,Auvergne-Rhone-Alpes
+CMD-2017,2026-05-08,Lampe LED,Maison,4,24.35,97.4,Occitanie
+CMD-2018,2026-05-08,Bouilloire,Maison,4,38.16,152.64,Hauts-de-France
+CMD-2019,2026-05-09,Bouilloire,Maison,4,42.4,169.6,Occitanie
+CMD-2020,2026-05-10,Smartphone,Telephonie,4,633.77,2535.08,Ile-de-France
+CMD-2021,2026-05-10,Cafetiere,Maison,3,61.16,183.48,Hauts-de-France
+CMD-2022,2026-05-10,Halteres 10kg,Sport,2,56.17,112.34,Hauts-de-France
+CMD-2023,2026-05-11,Ecran 27 pouces,Informatique,2,242.84,485.68,Nouvelle-Aquitaine
+CMD-2024,2026-05-11,Gourde isotherme,Sport,3,22.46,67.38,Auvergne-Rhone-Alpes
+CMD-2025,2026-05-11,Smartphone,Telephonie,4,578.92,2315.68,Nouvelle-Aquitaine
+CMD-2026,2026-05-11,Montre connectee,Sport,1,158.53,158.53,Auvergne-Rhone-Alpes
+CMD-2027,2026-05-12,Tapis de yoga,Sport,1,36.37,36.37,Nouvelle-Aquitaine
+CMD-2028,2026-05-12,Montre connectee,Sport,4,155.08,620.32,Ile-de-France
+CMD-2029,2026-05-12,Clavier mecanique,Informatique,2,79.9,159.8,Ile-de-France
+CMD-2030,2026-05-13,Ecouteurs Bluetooth,Telephonie,3,90.06,270.18,Nouvelle-Aquitaine
+CMD-2031,2026-05-13,Halteres 10kg,Sport,2,57.12,114.24,Occitanie
+CMD-2032,2026-05-14,Bouilloire,Maison,3,43.15,129.45,Nouvelle-Aquitaine
+CMD-2033,2026-05-14,Souris sans fil,Informatique,2,31.82,63.64,Ile-de-France
+CMD-2034,2026-05-14,Cafetiere,Maison,1,62.49,62.49,Occitanie
+CMD-2035,2026-05-15,Cafetiere,Maison,2,60.37,120.74,Nouvelle-Aquitaine
+CMD-2036,2026-05-16,Bouilloire,Maison,4,39.98,159.92,Nouvelle-Aquitaine
+CMD-2037,2026-05-16,Coque de protection,Telephonie,4,19.36,77.44,Nouvelle-Aquitaine
+CMD-2038,2026-05-16,Montre connectee,Sport,4,145.51,582.04,Auvergne-Rhone-Alpes
+CMD-2039,2026-05-16,Smartphone,Telephonie,1,620.57,620.57,Auvergne-Rhone-Alpes
+CMD-2040,2026-05-17,Halteres 10kg,Sport,1,53.23,53.23,Hauts-de-France
+CMD-2041,2026-05-17,Gourde isotherme,Sport,2,22.2,44.4,Hauts-de-France
+CMD-2042,2026-05-17,Gourde isotherme,Sport,3,21.55,64.65,Hauts-de-France
+CMD-2043,2026-05-17,Souris sans fil,Informatique,2,31.28,62.56,Occitanie
+CMD-2044,2026-05-18,Cafetiere,Maison,1,61.43,61.43,Occitanie
+CMD-2045,2026-05-18,Souris sans fil,Informatique,1,29.05,29.05,Nouvelle-Aquitaine
+CMD-2046,2026-05-18,Bouilloire,Maison,1,40.72,40.72,Nouvelle-Aquitaine
+CMD-2047,2026-05-18,Clavier mecanique,Informatique,4,77.4,309.6,Ile-de-France
+CMD-2048,2026-05-19,Cafetiere,Maison,3,61.17,183.51,Ile-de-France
+CMD-2049,2026-05-19,Gourde isotherme,Sport,4,22.54,90.16,Occitanie
+CMD-2050,2026-05-19,Montre connectee,Sport,3,148.14,444.42,Ile-de-France
+CMD-2051,2026-05-19,Lampe LED,Maison,1,25.8,25.8,Nouvelle-Aquitaine
+CMD-2052,2026-05-19,Smartphone,Telephonie,3,633.09,1899.27,Nouvelle-Aquitaine
+CMD-2053,2026-05-20,Bouilloire,Maison,1,38.66,38.66,Ile-de-France
+CMD-2054,2026-05-21,Aspirateur robot,Maison,3,276.02,828.06,Occitanie
+CMD-2055,2026-05-21,Ordinateur portable,Informatique,2,908.07,1816.14,Auvergne-Rhone-Alpes
+CMD-2056,2026-05-21,Montre connectee,Sport,2,147.59,295.18,Auvergne-Rhone-Alpes
+CMD-2057,2026-05-22,Smartphone,Telephonie,3,646.76,1940.28,Auvergne-Rhone-Alpes
+CMD-2058,2026-05-22,Ecouteurs Bluetooth,Telephonie,4,94.51,378.04,Auvergne-Rhone-Alpes
+CMD-2059,2026-05-22,Halteres 10kg,Sport,2,56.38,112.76,Occitanie
+CMD-2060,2026-05-22,Ecran 27 pouces,Informatique,1,220.07,220.07,Hauts-de-France
+CMD-2061,2026-05-23,Montre connectee,Sport,4,157.05,628.2,Nouvelle-Aquitaine
+CMD-2062,2026-05-23,Ecouteurs Bluetooth,Telephonie,4,91.05,364.2,Auvergne-Rhone-Alpes
+CMD-2063,2026-05-23,Tapis de yoga,Sport,3,37.47,112.41,Hauts-de-France
+CMD-2064,2026-05-23,Montre connectee,Sport,1,144.4,144.4,Nouvelle-Aquitaine
+CMD-2065,2026-05-24,Montre connectee,Sport,3,147.77,443.31,Ile-de-France
+CMD-2066,2026-05-24,Bouilloire,Maison,4,42.02,168.08,Auvergne-Rhone-Alpes
+CMD-2067,2026-05-24,Chargeur rapide,Telephonie,2,34.68,69.36,Ile-de-France
+CMD-2068,2026-05-25,Ordinateur portable,Informatique,4,818.3,3273.2,Ile-de-France
+CMD-2069,2026-05-26,Aspirateur robot,Maison,3,275.17,825.51,Ile-de-France
+CMD-2070,2026-05-26,Ordinateur portable,Informatique,1,911.2,911.2,Auvergne-Rhone-Alpes
+CMD-2071,2026-05-26,Ordinateur portable,Informatique,1,902.14,902.14,Auvergne-Rhone-Alpes
+CMD-2072,2026-05-26,Halteres 10kg,Sport,1,57.22,57.22,Occitanie
+CMD-2073,2026-05-27,Tapis de yoga,Sport,4,37.45,149.8,Occitanie
+CMD-2074,2026-05-27,Montre connectee,Sport,3,145.66,436.98,Ile-de-France
+CMD-2075,2026-05-27,Cafetiere,Maison,4,60.03,240.12,Ile-de-France
+CMD-2076,2026-05-28,Aspirateur robot,Maison,4,268.53,1074.12,Auvergne-Rhone-Alpes
+CMD-2077,2026-05-28,Halteres 10kg,Sport,4,53.03,212.12,Nouvelle-Aquitaine
+CMD-2078,2026-05-28,Halteres 10kg,Sport,1,58.78,58.78,Occitanie
+CMD-2079,2026-05-29,Ordinateur portable,Informatique,1,870.63,870.63,Occitanie
+CMD-2080,2026-05-30,Souris sans fil,Informatique,2,31.05,62.1,Ile-de-France
+CMD-2081,2026-05-30,Souris sans fil,Informatique,3,29.09,87.27,Occitanie
+CMD-2082,2026-05-30,Tapis de yoga,Sport,4,35.43,141.72,Hauts-de-France
+CMD-2083,2026-05-30,Clavier mecanique,Informatique,1,75.0,75.0,Hauts-de-France
+CMD-2084,2026-05-31,Lampe LED,Maison,3,25.05,75.15,Ile-de-France

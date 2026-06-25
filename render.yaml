@@ -1,0 +1,11 @@
+# Configuration de deploiement pour Render (https://render.com)
+# Connectez ce depot a Render : il lira ce fichier et deploiera le service.
+services:
+  - type: web
+    name: salesinsight-cloud
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 5000

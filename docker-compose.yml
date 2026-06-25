@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      # Pour utiliser PostgreSQL au lieu de SQLite, decommentez la base ci-dessous
+      # et la ligne DATABASE_URL :
+      # - DATABASE_URL=postgresql://app:app@db:5432/sales
+    # depends_on:
+    #   - db
+
+  # db:
+  #   image: postgres:16-alpine
+  #   environment:
+  #     - POSTGRES_USER=app
+  #     - POSTGRES_PASSWORD=app
+  #     - POSTGRES_DB=sales
+  #   ports:
+  #     - "5432:5432"
